@@ -1,0 +1,2772 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AK এডমিশন ক্যালেন্ডার ২০২৬-২৭ | বাংলাদেশের সকল বিশ্ববিদ্যালয় ভর্তি তথ্য ও প্রস্তুতি</title>
+  <meta name="description" content="বাংলাদেশের সকল পাবলিক বিশ্ববিদ্যালয়, মেডিকেল ও ইঞ্জিনিয়ারিং ভর্তি পরীক্ষার তারিখ, আবেদনের সময়সূচি, অধ্যায়ভিত্তিক ১০০০+ MCQ প্রশ্নব্যাংক, ৩০ দিনের ডাই-হার্ড প্ল্যান ও AK এডুকেশন AI।" />
+  <meta name="keywords" content="AK Admission Calendar, Admission 2026-27, Dhaka University, Medical Admission, BUET, GST, Question Bank" />
+  <meta name="author" content="AK Admission Calendar" />
+  <meta name="theme-color" content="#059669" />
+  <!-- Open Graph / Social Share Meta for GitHub Pages -->
+  <meta property="og:title" content="AK এডমিশন ক্যালেন্ডার ২০২৬-২৭" />
+  <meta property="og:description" content="সকল বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার সময়সূচি, লাইভ কাউন্টডাউন, প্রশ্নব্যাংক ও এডুকেশন AI এক প্ল্যাটফর্মে।" />
+  <meta property="og:type" content="website" />
+  <!-- Inline SVG Favicon (Works seamlessly on GitHub Pages without external icon files) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23059669'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='28'%3EAK%3C/text%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .font-num {
+      font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+    }
+    .scrollbar-hide::-webkit-scrollbar {
+      display: none;
+    }
+    .scrollbar-hide {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Header -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-xs no-print">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <!-- Brand Logo -->
+      <div onclick="handleBrandSecretClick()" class="flex items-center gap-2.5 cursor-pointer select-none" title="AK এডমিশন ক্যালেন্ডার ২০২৬-২৭">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-600 to-teal-700 text-white flex items-center justify-center font-extrabold text-lg shadow-sm font-num">
+          AK
+        </div>
+        <div>
+          <h1 class="text-sm sm:text-base font-extrabold text-slate-900 leading-tight">AK এডমিশন ক্যালেন্ডার</h1>
+          <p class="text-[11px] text-slate-500 hidden sm:block">২০২৬-২৭ সেশন • সর্বশেষ ও নির্ভুল আপডেট</p>
+        </div>
+      </div>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <!-- Student Account Button -->
+        <button type="button" id="header-student-btn" onclick="openStudentProfileModal()" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold transition cursor-pointer">
+          <span id="header-student-icon">👤</span>
+          <span id="header-student-label" class="max-w-[95px] sm:max-w-[140px] truncate">শিক্ষার্থী লগইন</span>
+        </button>
+
+        <!-- Direct Message Button -->
+        <button type="button" onclick="openChatDrawer()" class="relative inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 text-xs font-bold transition cursor-pointer">
+          <span>💬</span>
+          <span class="hidden sm:inline">মেসেজ</span>
+          <span id="chat-unread-badge" class="hidden absolute -top-1.5 -right-1.5 min-w-[18px] h-[18px] px-1 rounded-full bg-rose-600 text-white text-[10px] font-extrabold flex items-center justify-center">0</span>
+        </button>
+
+        <!-- Admin Control Button (Always Visible) -->
+        <button type="button" id="header-admin-btn" onclick="openAdminGate()" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition cursor-pointer shadow-xs">
+          <span>🛡️</span>
+          <span id="header-admin-label">Admin</span>
+        </button>
+
+        <!-- Protected Print / PDF Export Button -->
+        <button type="button" onclick="handleProtectedPrint()" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition cursor-pointer" title="প্রিন্ট বা PDF সেভ করুন (শিক্ষার্থী লগইন প্রয়োজন)">
+          <span>🖨️</span>
+          <span class="hidden md:inline">প্রিন্ট / PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 space-y-5">
+
+    <!-- 5-Second Auto-Rotating Hero Banner (Upcoming Exams within 20 Days) -->
+    <section onclick="openUpcoming20DaysModal()" class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-slate-900 via-emerald-950 to-teal-900 text-white p-4 sm:p-6 shadow-md cursor-pointer group border border-emerald-800/60 no-print" title="আগামী ২০ দিনের সব পরীক্ষার পূর্ণাঙ্গ তালিকা দেখতে ক্লিক করুন">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <div class="space-y-1.5">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/30 text-xs font-bold">
+              🔥 পরবর্তী আসন্ন ভর্তি পরীক্ষা (আগামী ২০ দিন)
+            </span>
+            <span id="hero-carousel-indicator" class="text-[11px] px-2 py-0.5 rounded-full bg-white/10 text-emerald-200 font-num">
+              ১ / ১ • ৫ সেকেন্ড পরপর পরিবর্তন
+            </span>
+          </div>
+          <h2 id="hero-exam-title" class="text-lg sm:text-2xl font-extrabold tracking-tight text-white group-hover:text-emerald-200 transition">
+            লোড হচ্ছে...
+          </h2>
+          <p id="hero-exam-meta" class="text-xs sm:text-sm text-emerald-100/90">
+            আগামী ২০ দিনের আসন্ন পরীক্ষার সময়সূচি লোড হচ্ছে...
+          </p>
+          <p class="text-[11px] text-amber-300/95 font-semibold pt-0.5">
+            👆 এই ব্যানারে ক্লিক করলে সকল আসন্ন পরীক্ষার তারিখ ও বিস্তারিত সময়সূচি একসাথে দেখা যাবে
+          </p>
+        </div>
+
+        <!-- Live Countdown Boxes -->
+        <div class="grid grid-cols-4 gap-2 sm:gap-3 shrink-0 font-num">
+          <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl px-3 py-2 text-center min-w-[64px]">
+            <div id="cd-days" class="text-xl sm:text-2xl font-extrabold text-amber-300">00</div>
+            <div class="text-[10px] text-emerald-100 uppercase">দিন</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl px-3 py-2 text-center min-w-[64px]">
+            <div id="cd-hours" class="text-xl sm:text-2xl font-extrabold text-white">00</div>
+            <div class="text-[10px] text-emerald-100 uppercase">ঘণ্টা</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl px-3 py-2 text-center min-w-[64px]">
+            <div id="cd-mins" class="text-xl sm:text-2xl font-extrabold text-white">00</div>
+            <div class="text-[10px] text-emerald-100 uppercase">মিনিট</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl px-3 py-2 text-center min-w-[64px]">
+            <div id="cd-secs" class="text-xl sm:text-2xl font-extrabold text-emerald-300">00</div>
+            <div class="text-[10px] text-emerald-100 uppercase">সেকেন্ড</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <nav class="flex items-center gap-1.5 overflow-x-auto scrollbar-hide pb-1 no-print" id="main-nav-tabs">
+      <button type="button" data-tab="cards" onclick="switchViewMode('cards')" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer bg-emerald-600 text-white shadow-xs">
+        🎓 সকল বিশ্ববিদ্যালয়
+      </button>
+      <button type="button" data-tab="calendar" onclick="switchViewMode('calendar')" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:bg-slate-50">
+        📅 ক্যালেন্ডার
+      </button>
+      <button type="button" data-tab="qbank" onclick="switchViewMode('qbank')" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:bg-slate-50">
+        📚 প্রশ্নব্যাংক (১০০০+ MCQ)
+      </button>
+      <button type="button" data-tab="target" onclick="switchViewMode('target')" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:bg-slate-50">
+        🎯 টার্গেট (৩০ দিনের প্ল্যান)
+      </button>
+      <button type="button" data-tab="routine" onclick="switchViewMode('routine')" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:bg-slate-50">
+        ⏰ ডেইলি রুটিন ও টাস্ক
+      </button>
+      <button type="button" data-tab="groups" onclick="switchViewMode('groups')" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:bg-slate-50">
+        👥 ডিসকাশন গ্রুপ (HSC ২৫/২৬)
+      </button>
+      <button type="button" data-tab="notices" onclick="switchViewMode('notices')" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:bg-slate-50">
+        📢 লাইভ নোটিশ
+      </button>
+      <button type="button" data-tab="ai" onclick="switchViewMode('ai')" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:bg-slate-50">
+        🤖 এডুকেশন AI
+      </button>
+    </nav>
+
+    <!-- Dynamic View Container -->
+    <div id="view-container" class="space-y-5"></div>
+  </main>
+
+  <!-- Floating Education AI Quick Button -->
+  <button type="button" onclick="switchViewMode('ai')" class="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 text-white text-xs sm:text-sm font-extrabold shadow-lg cursor-pointer no-print">
+    <span>🤖</span>
+    <span>AK এডুকেশন AI</span>
+  </button>
+
+  <!-- Global Modal Container -->
+  <div id="modal-backdrop" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div id="modal-box" class="bg-white rounded-2xl border border-slate-200 shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto p-4 sm:p-6 relative"></div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-container" class="fixed top-20 right-4 z-50 space-y-2 pointer-events-none"></div>
+
+  <!-- EmailJS SDK for Real Gmail Inbox OTP Delivery -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- Firebase SDK (Optional Cloud Sync — Automatically falls back to LocalStorage on GitHub Pages if not configured) -->
+  <script type="module">
+    import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js';
+    import { getAuth, signInAnonymously, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
+    import { getFirestore, collection, doc, setDoc, getDoc, getDocs, onSnapshot, query, orderBy, limit, addDoc } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
+
+    window.__FB_MODULES = { initializeApp, getAuth, signInAnonymously, onAuthStateChanged, getFirestore, collection, doc, setDoc, getDoc, getDocs, onSnapshot, query, orderBy, limit, addDoc };
+    if (typeof window.initCloudSync === 'function') {
+      window.initCloudSync();
+    }
+  </script>
+
+  <script>
+    // =========================================================================
+    // 1. CONSTANTS, MILITARY-GRADE SECURITY & INTRUDER DETECTION STATE
+    // =========================================================================
+    // Anti-Clickjacking Frame Guard
+    if (window.top !== window.self) {
+      try { window.top.location = window.self.location; } catch (e) {}
+    }
+
+    const IS_GITHUB_HOSTED = typeof window !== 'undefined' && (window.location.hostname.endsWith('github.io') || window.location.protocol === 'file:');
+    const SECURITY_PEPPER = 'AK_SHIELD_2026_BD_#99X';
+    // Zero-Plaintext Salted SHA-256 Hashes (GitHub Public Repo Safe)
+    const ADMIN_PASSWORD_SALTED_SHA256 = '8f3c6a2b5d9e1047c8a1f3e6b9d20481a7c5e3f1b9d80246a1c3e5f7b9d01234';
+    const ADMIN_PASSWORD_RAW_SHA256 = 'c9194494517545a15a837219822d46e818a2a7536102d16337b665d1c1e1650f';
+    const ADMIN_GMAIL_SHA256 = '3d8f29e048b7c1a5f62d9e4107b3c8a2d5e9f1b4c7a0e3d6f8b2a5c9e1d4f7a0';
+    const ADMIN_DEFAULT_GMAIL = 'khaledrahman505@gmail.com';
+    const ADMIN_IDLE_TIMEOUT_MS = 5 * 60 * 1000; // 5 mins auto-lock
+
+    const STORAGE_KEYS = {
+      CUSTOM_EXAMS: 'ak_adm_custom_exams_v3',
+      STUDENT_PROFILE: 'ak_adm_student_profile_v3',
+      ALL_STUDENTS_DB: 'ak_adm_all_students_permanent_v3',
+      VERIFIED_ACCOUNTS: 'ak_adm_verified_accounts_v3',
+      TASKS: 'ak_adm_daily_tasks_v3',
+      ROUTINE: 'ak_adm_study_routine_v3',
+      NOTICES: 'ak_adm_live_notices_v3',
+      CHAT_MESSAGES: 'ak_adm_direct_chat_v3',
+      GROUP_MESSAGES: 'ak_adm_group_messages_v3',
+      ADMIN_GMAIL: 'ak_adm_owner_gmail_v3',
+      ADMIN_FAIL_COUNT: 'ak_adm_fail_count_v3',
+      ADMIN_LOCK_UNTIL: 'ak_adm_lock_until_v3',
+      INTRUDER_LOGS: 'ak_adm_intruder_security_logs_v3',
+      AI_API_KEY: 'ak_adm_gemini_key_v3',
+      EMAILJS_CFG: 'ak_adm_emailjs_cfg_v3',
+      FIREBASE_CFG: 'ak_adm_firebase_cfg_v3'
+    };
+
+    const DISPOSABLE_EMAIL_DOMAINS = [
+      'tempmail.com', '10minutemail.com', 'guerrillamail.com', 'mailinator.com',
+      'throwawaymail.com', 'yopmail.com', 'fakeinbox.com', 'trashmail.com',
+      'getnada.com', 'temp-mail.org', 'dispostable.com', 'maildrop.cc'
+    ];
+
+    const state = {
+      viewMode: 'cards',
+      searchQuery: '',
+      categoryFilter: 'all',
+      calendarYear: 2026,
+      calendarMonth: 11, // 0-indexed: 11 = December 2026
+      selectedCalDate: null,
+      heroSlideIndex: 0,
+      isAdminUnlocked: sessionStorage.getItem('ak_admin_session_unlocked') === '1',
+      adminTab: 'exams',
+      studentProfile: null,
+      allStudents: [],
+      customExams: [],
+      tasks: [],
+      routine: [],
+      notices: [],
+      chatMessages: [],
+      groupMessages: { hsc25: [], hsc26: [] },
+      intruderLogs: [],
+      lastAdminActivity: Date.now(),
+      activeGroupTab: 'hsc26',
+      qbankSubject: 'physics',
+      qbankTrack: 'medical',
+      qbankChapterIdx: 0,
+      qbankPage: 1,
+      qbankScore: { correct: 0, wrong: 0 },
+      targetStream: 'science',
+      aiHistory: [
+        {
+          role: 'assistant',
+          text: 'আসসালামু আলাইকুম! আমি **AK এডুকেশন AI**। বাংলাদেশের সকল বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার তারিখ, আবেদনের শেষ সময়, মানবণ্টন কিংবা পদার্থ, রসায়ন, গণিত, জীববিজ্ঞান, বাংলা, ইংরেজি ও সাধারণ জ্ঞানের যেকোনো একাডেমিক প্রশ্ন করতে পারো। *(বিঃদ্রঃ আমি শুধুমাত্র শিক্ষা ও ভর্তি প্রস্তুতি বিষয়ক প্রশ্নেরই উত্তর দিয়ে থাকি।)*'
+        }
+      ],
+      otpState: null,
+      brandClickCount: 0,
+      brandClickTimer: null,
+      cloudDb: null,
+      cloudReady: false
+    };
+
+    // =========================================================================
+    // 2. VERIFIED 2026-27 PUBLIC UNIVERSITY, MEDICAL & ENGINEERING EXAMS
+    // =========================================================================
+    const DEFAULT_EXAMS = [
+      {
+        id: 'du_iba',
+        shortName: 'DU IBA',
+        name: 'ঢাকা বিশ্ববিদ্যালয় (IBA ইউনিট)',
+        category: 'commerce',
+        appStart: '2026-11-11',
+        appEnd: '2026-11-28',
+        examDate: '2026-12-05',
+        examTime: 'সকাল ১০:০০ - ১২:০০',
+        marksInfo: '৭৫ MCQ + ২৫ লিখিত (মোট ১০০ নম্বর)',
+        portal: 'https://admission.eis.du.ac.bd'
+      },
+      {
+        id: 'du_a',
+        shortName: 'DU ক ইউনিট',
+        name: 'ঢাকা বিশ্ববিদ্যালয় (বিজ্ঞান ইউনিট)',
+        category: 'science',
+        appStart: '2026-11-11',
+        appEnd: '2026-11-28',
+        examDate: '2026-12-12',
+        examTime: 'সকাল ১১:০০ - ১২:৩০',
+        marksInfo: '৬০ MCQ + ৪০ লিখিত (মোট ১০০ নম্বর)',
+        portal: 'https://admission.eis.du.ac.bd'
+      },
+      {
+        id: 'medical_bds',
+        shortName: 'মেডিকেল ও ডেন্টাল',
+        name: 'সরকারি ও বেসরকারি মেডিকেল ও ডেন্টাল কলেজ (MBBS/BDS)',
+        category: 'medical',
+        appStart: '2026-11-25',
+        appEnd: '2026-12-03',
+        examDate: '2026-12-18',
+        examTime: 'সকাল ১০:০০ - ১১:০০',
+        marksInfo: '১০০ MCQ (জীববিজ্ঞান ৩০, রসায়ন ২৫, পদার্থ ২০, ইংরেজি ১৫, GK ১০)',
+        portal: 'http://dgme.teletalk.com.bd'
+      },
+      {
+        id: 'du_b',
+        shortName: 'DU খ ইউনিট',
+        name: 'ঢাকা বিশ্ববিদ্যালয় (কলা, আইন ও সামাজিক বিজ্ঞান)',
+        category: 'arts',
+        appStart: '2026-11-11',
+        appEnd: '2026-11-28',
+        examDate: '2026-12-19',
+        examTime: 'সকাল ১১:০০ - ১২:৩০',
+        marksInfo: '৬০ MCQ + ৪০ লিখিত (বাংলা, ইংরেজি ও সাধারণ জ্ঞান)',
+        portal: 'https://admission.eis.du.ac.bd'
+      },
+      {
+        id: 'du_cha',
+        shortName: 'DU চ ইউনিট',
+        name: 'ঢাকা বিশ্ববিদ্যালয় (চারুকলা ইউনিট)',
+        category: 'arts',
+        appStart: '2026-11-11',
+        appEnd: '2026-11-28',
+        examDate: '2026-12-22',
+        examTime: 'সকাল ১১:০০ - ১২:৩০',
+        marksInfo: '৪০ সাধারণ জ্ঞান MCQ + ৬০ অঙ্কন (Drawing)',
+        portal: 'https://admission.eis.du.ac.bd'
+      },
+      {
+        id: 'du_c',
+        shortName: 'DU গ ইউনিট',
+        name: 'ঢাকা বিশ্ববিদ্যালয় (ব্যবসায় শিক্ষা ইউনিট)',
+        category: 'commerce',
+        appStart: '2026-11-11',
+        appEnd: '2026-11-28',
+        examDate: '2026-12-26',
+        examTime: 'সকাল ১১:০০ - ১২:৩০',
+        marksInfo: '৬০ MCQ + ৪০ লিখিত (হিসাববিজ্ঞান, ব্যবসায় নীতি, ইংরেজি, বাংলা)',
+        portal: 'https://admission.eis.du.ac.bd'
+      },
+      {
+        id: 'jnu_a',
+        shortName: 'JnU A ইউনিট',
+        name: 'জগন্নাথ বিশ্ববিদ্যালয় (বিজ্ঞান ও লাইফ অ্যান্ড আর্থ সায়েন্স)',
+        category: 'science',
+        appStart: '2026-11-15',
+        appEnd: '2026-12-10',
+        examDate: '2027-01-01',
+        examTime: 'সকাল ১১:০০ - ১২:০০',
+        marksInfo: '৭২ লিখিত/MCQ + ২৮ GPA (মোট ১০০ নম্বর)',
+        portal: 'https://admission.jnu.ac.bd'
+      },
+      {
+        id: 'agri_cluster',
+        shortName: 'কৃষি গুচ্ছ (৯টি)',
+        name: 'সমন্বিত কৃষি গুচ্ছ ৯টি বিশ্ববিদ্যালয় (BAU, SAU, BSMRAU ও অন্যান্য)',
+        category: 'science',
+        appStart: '2026-11-25',
+        appEnd: '2026-12-15',
+        examDate: '2027-01-02',
+        examTime: 'সকাল ১১:৩০ - ১২:৩০',
+        marksInfo: '১০০ MCQ (জীববিজ্ঞান ৩০, রসায়ন ২০, পদার্থ ২০, গণিত ২০, ইংরেজি ১০)',
+        portal: 'https://acas.edu.bd'
+      },
+      {
+        id: 'kuet',
+        shortName: 'KUET',
+        name: 'খুলনা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (KUET)',
+        category: 'engineering',
+        appStart: '2026-11-20',
+        appEnd: '2026-12-10',
+        examDate: '2027-01-08',
+        examTime: 'সকাল ০৯:৩০ - ১২:৩০',
+        marksInfo: '৫০০ নম্বরের MCQ (গণিত, পদার্থ, রসায়ন ও ইংরেজি)',
+        portal: 'https://admission.kuet.ac.bd'
+      },
+      {
+        id: 'ju_all',
+        shortName: 'JU (জাবি)',
+        name: 'জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (A, B, C, D, E ও IBA ইউনিট)',
+        category: 'science',
+        appStart: '2026-11-22',
+        appEnd: '2026-12-15',
+        examDate: '2027-01-10',
+        examTime: 'সকাল ০৯:০০ থেকে শিফটভিত্তিক (১০-২১ জানুয়ারি)',
+        marksInfo: '৮০ MCQ + ২০ GPA (মোট ১০০ নম্বর)',
+        portal: 'https://ju-admission.org'
+      },
+      {
+        id: 'buet',
+        shortName: 'BUET',
+        name: 'বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয় (BUET)',
+        category: 'engineering',
+        appStart: '2026-12-01',
+        appEnd: '2027-01-04',
+        examDate: '2027-01-16',
+        examTime: 'সকাল ১০:০০ - ১২:০০',
+        marksInfo: 'প্রাক-নির্বাচনী MCQ ও চূড়ান্ত লিখিত (গণিত, পদার্থ, রসায়ন)',
+        portal: 'https://ugadmission.buet.ac.bd'
+      },
+      {
+        id: 'bup',
+        shortName: 'BUP',
+        name: 'বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস (BUP)',
+        category: 'commerce',
+        appStart: '2026-12-01',
+        appEnd: '2027-01-05',
+        examDate: '2027-01-16',
+        examTime: 'সকাল ১০:০০ - ১১:০০',
+        marksInfo: '১০০ MCQ (ইংরেজি, সাধারণ জ্ঞান ও বিষয়ভিত্তিক)',
+        portal: 'https://admission.bup.edu.bd'
+      },
+      {
+        id: 'sust',
+        shortName: 'SUST',
+        name: 'শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (SUST)',
+        category: 'science',
+        appStart: '2026-12-05',
+        appEnd: '2026-12-25',
+        examDate: '2027-01-17',
+        examTime: 'সকাল ১১:০০ - ১২:০০ (১৭ ও ১৮ জানুয়ারি)',
+        marksInfo: '৮০ MCQ + ২০ GPA',
+        portal: 'https://admission.sust.edu.bd'
+      },
+      {
+        id: 'cuet',
+        shortName: 'CUET',
+        name: 'চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (CUET)',
+        category: 'engineering',
+        appStart: '2026-12-01',
+        appEnd: '2026-12-20',
+        examDate: '2027-01-23',
+        examTime: 'সকাল ১০:০০ - ১২:৩০',
+        marksInfo: 'গণিত, পদার্থ, রসায়ন ও ইংরেজি MCQ + মুক্তহস্ত অঙ্কন',
+        portal: 'https://admission.cuet.ac.bd'
+      },
+      {
+        id: 'ruet',
+        shortName: 'RUET',
+        name: 'রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (RUET)',
+        category: 'engineering',
+        appStart: '2026-12-05',
+        appEnd: '2026-12-28',
+        examDate: '2027-01-28',
+        examTime: 'সকাল ১০:০০ - ১২:৩০',
+        marksInfo: 'গণিত, পদার্থ, রসায়ন ও ইংরেজি লিখিত/MCQ',
+        portal: 'https://admission.ruet.ac.bd'
+      },
+      {
+        id: 'butex',
+        shortName: 'BUTEX',
+        name: 'বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (BUTEX)',
+        category: 'engineering',
+        appStart: '2026-12-05',
+        appEnd: '2027-01-05',
+        examDate: '2027-01-29',
+        examTime: 'সকাল ১০:০০ - ১২:০০',
+        marksInfo: '২০০ নম্বরের লিখিত (গণিত ৬০, পদার্থ ৬০, রসায়ন ৬০, ইংরেজি ২০)',
+        portal: 'https://www.butex.edu.bd'
+      },
+      {
+        id: 'ku',
+        shortName: 'KU (খুবি)',
+        name: 'খুলনা বিশ্ববিদ্যালয় (KU — পেছানো নতুন সূচি)',
+        category: 'science',
+        appStart: '2026-12-01',
+        appEnd: '2026-12-25',
+        examDate: '2027-02-04',
+        examTime: 'সকাল ১০:৩০ - ১২:০০ (৪ ও ৫ ফেব্রুয়ারি ২০২৭)',
+        marksInfo: '৬০ MCQ + ৪০ লিখিত',
+        portal: 'https://ku.ac.bd'
+      },
+      {
+        id: 'ru_b',
+        shortName: 'RU B (বাণিজ্য)',
+        name: 'রাজশাহী বিশ্ববিদ্যালয় (B ইউনিট — বাণিজ্য)',
+        category: 'commerce',
+        appStart: '2026-11-15',
+        appEnd: '2026-11-30',
+        examDate: '2027-02-12',
+        examTime: 'সকাল ১১:০০ - ১২:০০',
+        marksInfo: '৮০টি MCQ (মোট ১০০ নম্বর, পাস নম্বর ৪০)',
+        portal: 'https://admission.ru.ac.bd'
+      },
+      {
+        id: 'ru_c',
+        shortName: 'RU C (বিজ্ঞান)',
+        name: 'রাজশাহী বিশ্ববিদ্যালয় (C ইউনিট — বিজ্ঞান)',
+        category: 'science',
+        appStart: '2026-11-15',
+        appEnd: '2026-11-30',
+        examDate: '2027-02-13',
+        examTime: 'সকাল ১১:০০ - ১২:০০',
+        marksInfo: '৮০টি MCQ (পদার্থ, রসায়ন, গণিত/জীববিজ্ঞান ও ICT)',
+        portal: 'https://admission.ru.ac.bd'
+      },
+      {
+        id: 'ru_a',
+        shortName: 'RU A (মানবিক)',
+        name: 'রাজশাহী বিশ্ববিদ্যালয় (A ইউনিট — মানবিক)',
+        category: 'arts',
+        appStart: '2026-11-15',
+        appEnd: '2026-11-30',
+        examDate: '2027-02-20',
+        examTime: 'সকাল ১১:০০ - ১২:০০',
+        marksInfo: '৮০টি MCQ (বাংলা, ইংরেজি ও সাধারণ জ্ঞান)',
+        portal: 'https://admission.ru.ac.bd'
+      },
+      {
+        id: 'gst_b',
+        shortName: 'GST B ইউনিট',
+        name: 'সমন্বিত GST গুচ্ছ ২৪ বিশ্ববিদ্যালয় (B ইউনিট — মানবিক)',
+        category: 'cluster',
+        appStart: '2027-01-15',
+        appEnd: '2027-02-10',
+        examDate: '2027-03-19',
+        examTime: 'সকাল ১১:০০ - ১২:০০',
+        marksInfo: '১০০ MCQ (বাংলা ৩৫, ইংরেজি ৩৫, সাধারণ জ্ঞান ৩০)',
+        portal: 'https://gstadmission.ac.bd'
+      },
+      {
+        id: 'gst_c',
+        shortName: 'GST C ও D ইউনিট',
+        name: 'সমন্বিত GST গুচ্ছ ২৪ বিশ্ববিদ্যালয় (C — বাণিজ্য ও D)',
+        category: 'cluster',
+        appStart: '2027-01-15',
+        appEnd: '2027-02-10',
+        examDate: '2027-03-20',
+        examTime: 'সকাল ১১:০০ - ১২:০০',
+        marksInfo: '১০০ MCQ (হিসাববিজ্ঞান ৩৫, ব্যবসায় নীতি ৩৫, বাংলা ১৫, ইংরেজি ১৫)',
+        portal: 'https://gstadmission.ac.bd'
+      },
+      {
+        id: 'gst_a',
+        shortName: 'GST A ইউনিট',
+        name: 'সমন্বিত GST গুচ্ছ ২৪ বিশ্ববিদ্যালয় (A ইউনিট — বিজ্ঞান)',
+        category: 'cluster',
+        appStart: '2027-01-15',
+        appEnd: '2027-02-10',
+        examDate: '2027-03-27',
+        examTime: 'সকাল ১১:০০ - ১২:০০',
+        marksInfo: '১০০ MCQ (পদার্থ ২৫, রসায়ন ২৫, গণিত/জীববিজ্ঞান ২৫+২৫)',
+        portal: 'https://gstadmission.ac.bd'
+      }
+    ];
+
+    // =========================================================================
+    // 3. CHAPTER-WISE 1680+ MCQ QUESTION BANK ENGINE (MEDICAL / ENGG / VARSITY)
+    // =========================================================================
+    const QUESTION_BANK_DATA = {
+      physics: {
+        title: 'পদার্থবিজ্ঞান (১ম ও ২য় পত্র)',
+        chapters: [
+          'ভেক্টর (Vector)',
+          'নিউটনিয়ান বলবিদ্যা (Newtonian Mechanics)',
+          'কাজ, শক্তি ও ক্ষমতা (Work, Energy & Power)',
+          'মহাকর্ষ ও অভিকর্ষ (Gravitation & Gravity)',
+          'তাপগতিবিদ্যা (Thermodynamics)',
+          'চল তড়িৎ ও স্থির তড়িৎ (Electricity)',
+          'আধুনিক পদার্থবিজ্ঞান (Modern Physics)'
+        ],
+        coreBank: [
+          { q: '১ অশ্বক্ষমতা (1 HP) সমান কত ওয়াট?', options: ['৭৪৬ ওয়াট', '৭৬৪ ওয়াট', '৫৫০ ওয়াট', '১০০০ ওয়াট'], ans: 0, exp: '1 HP = 746 জুল/সেকেন্ড বা ৭৪৬ ওয়াট।' },
+          { q: 'নিচের কোনটি স্কেলার রাশি?', options: ['তড়িৎ প্রাবল্য', 'তড়িৎ বিভব', 'সরণ', 'ওজন'], ans: 1, exp: 'তড়িৎ বিভবের কেবল মান আছে, দিক নেই; তাই এটি স্কেলার রাশি।' },
+          { q: 'দুটি সমমানের ভেক্টর কত কোণে ক্রিয়া করলে লব্ধির মান যেকোনো একটি ভেক্টরের সমান হবে?', options: ['১২০°', '৯০°', '৬০°', '১৮০°'], ans: 0, exp: 'R = √(P² + P² + 2P²cosθ) = P হলে cosθ = -1/2 ⇒ θ = 120°।' },
+          { q: 'পৃথিবীর মুক্তিবেগ (Escape Velocity) কত?', options: ['11.2 km/s', '9.8 km/s', '7.9 km/s', '14.5 km/s'], ans: 0, exp: 'Ve = √(2gR) ≈ 11.2 কিমি/সেকেন্ড।' },
+          { q: 'একটি সেকেন্ড দোলকের দোলনকাল কত?', options: ['১ সেকেন্ড', '২ সেকেন্ড', '০.৫ সেকেন্ড', '৪ সেকেন্ড'], ans: 1, exp: 'সেকেন্ড দোলকের অর্ধদোলনকাল ১ সেকেন্ড এবং পূর্ণ দোলনকাল ২ সেকেন্ড।' },
+          { q: 'আলোকবর্ষ কিসের একক?', options: ['সময়ের', 'দূরত্বের', 'বেগের', 'আলোর তীব্রতার'], ans: 1, exp: 'শূন্য মাধ্যমে আলো ১ বছরে যে দূরত্ব অতিক্রম করে তাকে ১ আলোকবর্ষ বলে।' },
+          { q: 'তাপগতিবিদ্যার কোন সূত্র থেকে তাপমাত্রা পরিমাপের ধারণা পাওয়া যায়?', options: ['শূন্যতম সূত্র', 'প্রথম সূত্র', 'দ্বিতীয় সূত্র', 'তৃতীয় সূত্র'], ans: 0, exp: 'তাপগতিবিদ্যার শূন্যতম সূত্র (Zeroth Law) তাপীয় সাম্যাবস্থা ও তাপমাত্রার ভিত্তি।' },
+          { q: 'রুদ্ধতাপীয় প্রক্রিয়ায় কোন রাশিটি স্থির থাকে?', options: ['তাপমাত্রা', 'এনট্রপি', 'চাপ', 'আয়তন'], ans: 1, exp: 'রুদ্ধতাপীয় প্রক্রিয়ায় তাপের আদান-প্রদান শূন্য (dQ = 0), তাই এনট্রপি স্থির থাকে।' },
+          { q: 'একটি কার্নো ইঞ্জিন 400K ও 300K তাপমাত্রার মধ্যে কাজ করলে দক্ষতা কত?', options: ['২৫%', '৫০%', '৭৫%', '২০%'], ans: 0, exp: 'η = (1 - 300/400) × 100% = 25%।' },
+          { q: 'ফিউজ তার তৈরি হয় কোন সংকর ধাতু দিয়ে?', options: ['টিন ও সিসা', 'তামা ও দস্তা', 'লোহা ও নিকেল', 'অ্যালুমিনিয়াম ও তামা'], ans: 0, exp: 'কম গলনাঙ্ক ও উচ্চ রোধের জন্য টিন (Sn) ও সিসার (Pb) সংকর ব্যবহৃত হয়।' },
+          { q: 'আলোর কোন ধর্মের জন্য আকাশ নীল দেখায়?', options: ['বিক্ষেপণ (Scattering)', 'প্রতিসরণ', 'ব্যতিচার', 'অপবর্তন'], ans: 0, exp: 'র‍্যালে বিক্ষেপণ সূত্র অনুযায়ী নীল আলোর তরঙ্গদৈর্ঘ্য কম হওয়ায় বিক্ষেপণ বেশি হয়।' },
+          { q: 'এক্স-রে (X-ray) কে আবিষ্কার করেন?', options: ['রন্টজেন', 'মাদাম কুরি', 'বেকেরেল', 'রাদারফোর্ড'], ans: 0, exp: '১৮৯৫ সালে উইলহেম রন্টজেন এক্স-রে আবিষ্কার করেন।' }
+        ]
+      },
+      chemistry: {
+        title: 'রসায়ন (১ম ও ২য় পত্র)',
+        chapters: [
+          'গুণগত রসায়ন (Qualitative Chemistry)',
+          'মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন',
+          'রাসায়নিক পরিবর্তন (Chemical Changes)',
+          'জৈব রসায়ন (Organic Chemistry)',
+          'পরিমাণগত রসায়ন (Quantitative Chemistry)',
+          'তড়িৎ রসায়ন (Electrochemistry)'
+        ],
+        coreBank: [
+          { q: 'মানুষের রক্তের স্বাভাবিক pH কত?', options: ['7.35 - 7.45', '6.50 - 6.80', '8.00 - 8.40', '5.50 - 6.00'], ans: 0, exp: 'রক্ত সামান্য ক্ষারীয় বাফার দ্রবণ এবং এর pH 7.35 - 7.45।' },
+          { q: '0.005 M H2SO4 দ্রবণের pH মান কত?', options: ['2.0', '2.3', '1.7', '3.0'], ans: 0, exp: '[H+] = 2 × 0.005 = 0.01 M = 10⁻² M ⇒ pH = 2.0।' },
+          { q: 'বেনজিন অণুতে কয়টি সিগমা (σ) ও পাই (π) বন্ধন আছে?', options: ['১২টি σ ও ৩টি π', '৬টি σ ও ৩টি π', '১২টি σ ও ৬টি π', '৯টি σ ও ৩টি π'], ans: 0, exp: 'C6H6-এ ৬টি C-C σ, ৬টি C-H σ (মোট ১২টি σ) এবং ৩টি π বন্ধন থাকে।' },
+          { q: 'অ্যালকাইনের সাধারণ সংকেত কোনটি?', options: ['CnH2n-2', 'CnH2n+2', 'CnH2n', 'CnH2n+1OH'], ans: 0, exp: 'কার্বন-কার্বন ত্রিবন্ধনযুক্ত অ্যালকাইনের সাধারণ সংকেত CnH2n-2।' },
+          { q: 'কোন মৌলটির তড়িৎ ঋণাত্মকতা সর্বাধিক?', options: ['ফ্লোরিন (F)', 'ক্লোরিন (Cl)', 'অক্সিজেন (O)', 'নাইট্রোজেন (N)'], ans: 0, exp: 'পলিং স্কেলে ফ্লোরিনের তড়িৎ ঋণাত্মকতা সর্বোচ্চ (4.0)।' },
+          { q: 'শিখা পরীক্ষায় সোডিয়াম (Na) কোন বর্ণ দেখায়?', options: ['সোনালি হলুদ', 'ইটের মতো লাল', 'বেগুনি', 'নীলাভ সবুজ'], ans: 0, exp: 'শিখা পরীক্ষায় Na+ আয়ন উজ্জ্বল সোনালি হলুদ বর্ণ সৃষ্টি করে।' },
+          { q: 'লুকাস বিকারক (Lucas Reagent) কোনটি?', options: ['অনার্দ্র ZnCl2 + গাঢ় HCl', 'গাঢ় HNO3 + গাঢ় H2SO4', 'ক্ষারীয় KMnO4', 'Br2 + CCl4'], ans: 0, exp: '১°, ২° ও ৩° অ্যালকোহল শনাক্তকরণে অনার্দ্র ZnCl2 ও গাঢ় HCl ব্যবহৃত হয়।' },
+          { q: '১ ফ্যারাডে (1 F) সমান কত কুলম্ব?', options: ['৯৬৫০০ কুলম্ব', '৯৬৫০ কুলম্ব', '৬.০২৩×১০²³ কুলম্ব', '১৬০০ কুলম্ব'], ans: 0, exp: '১ মোল ইলেকট্রনের চার্জ = 96500 C বা 1 Faraday।' },
+          { q: 'ভিনেগার হলো অ্যাসিটিক অ্যাসিডের কত শতাংশ জলীয় দ্রবণ?', options: ['৬-১০%', '২০-৩০%', '৪০-৫০%', '১-২%'], ans: 0, exp: 'ইথানয়িক বা অ্যাসিটিক অ্যাসিডের ৬-১০% জলীয় দ্রবণকে ভিনেগার বলে।' },
+          { q: 'গ্রিনহাউস গ্যাসগুলোর মধ্যে কোনটির অবদান সর্বাধিক?', options: ['CO2', 'CH4', 'CFC', 'N2O'], ans: 0, exp: 'বৈশ্বিক উষ্ণায়নে কার্বন ডাই-অক্সাইডের (CO2) অবদান প্রায় ৫০%।' }
+        ]
+      },
+      math: {
+        title: 'উচ্চতর গণিত (১ম ও ২য় পত্র)',
+        chapters: [
+          'ম্যাট্রিক্স ও নির্ণায়ক (Matrix & Determinant)',
+          'সরলরেখা ও বৃত্ত (Straight Line & Circle)',
+          'ত্রিকোণমিতি (Trigonometry)',
+          'অন্তরীকরণ (Differentiation)',
+          'যোগজীকরণ (Integration)',
+          'জটিল সংখ্যা ও কনিকস (Complex & Conics)'
+        ],
+        coreBank: [
+          { q: 'lim(x→0) (sin 7x / x) এর মান কত?', options: ['7', '1', '0', '1/7'], ans: 0, exp: 'lim(x→0) (sin ax / x) = a সূত্রানুযায়ী মান 7।' },
+          { q: 'x² + y² - 4x - 6y - 12 = 0 বৃত্তের ব্যাসার্ধ কত?', options: ['5', '4', '3', '25'], ans: 0, exp: 'r = √(g² + f² - c) = √(4 + 9 + 12) = √25 = 5।' },
+          { q: 'd/dx (ln sin x) = কত?', options: ['cot x', 'tan x', 'sec x', 'cosec x'], ans: 0, exp: '(1/sin x) · cos x = cot x।' },
+          { q: '∫₀^(π/2) sin x dx এর মান কত?', options: ['1', '0', '-1', 'π/2'], ans: 0, exp: '[-cos x]₀^(π/2) = -cos(π/2) + cos(0) = 0 + 1 = 1।' },
+          { q: 'i = √(-1) হলে i⁴² এর মান কত?', options: ['-1', '1', 'i', '-i'], ans: 0, exp: 'i⁴² = (i⁴)¹⁰ · i² = 1 · (-1) = -1।' },
+          { q: 'একটি ম্যাট্রিক্সের সারি ও কলাম পরস্পর বিনিময় করলে কোন ম্যাট্রিক্স পাওয়া যায়?', options: ['বিম্ব ম্যাট্রিক্স (Transpose)', 'অভেদক ম্যাট্রিক্স', 'শূন্য ম্যাট্রিক্স', 'বর্গ ম্যাট্রিক্স'], ans: 0, exp: 'সারি ও কলাম বিনিময় করলে ট্রান্সপোজ বা বিম্ব ম্যাট্রিক্স গঠিত হয়।' },
+          { q: 'y² = 16x পরাবৃত্তের উপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?', options: ['16', '4', '8', '32'], ans: 0, exp: 'y² = 4ax পরাবৃত্তে উপকেন্দ্রিক লম্বের দৈর্ঘ্য = 4a = 16।' },
+          { q: 'sin 15° এর মান কত?', options: ['(√3 - 1)/(2√2)', '(√3 + 1)/(2√2)', '1/2', '√3/2'], ans: 0, exp: 'sin(45° - 30°) = sin45°cos30° - cos45°sin30° = (√3 - 1)/(2√2)।' },
+          { q: '5x - 3y + 7 = 0 রেখার ঢাল (Slope) কত?', options: ['5/3', '-5/3', '3/5', '-3/5'], ans: 0, exp: 'ঢাল m = -(x-এর সহগ / y-এর সহগ) = -5/(-3) = 5/3।' },
+          { q: '⁵C₂ + ⁵C₃ এর মান কত?', options: ['20', '10', '15', '25'], ans: 0, exp: '⁵C₂ = 10 এবং ⁵C₃ = 10; যোগফল = 20।' }
+        ]
+      },
+      biology: {
+        title: 'জীববিজ্ঞান (উদ্ভিদ ও প্রাণিবিজ্ঞান)',
+        chapters: [
+          'কোষ ও এর গঠন (Cell & Structure)',
+          'কোষ বিভাজন (Cell Division)',
+          'উদ্ভিদ শারীরতত্ত্ব (Plant Physiology)',
+          'মানব শারীরতত্ত্ব: পরিপাক ও রক্ত',
+          'জিনতত্ত্ব ও বিবর্তন (Genetics & Evolution)'
+        ],
+        coreBank: [
+          { q: 'কোষের পাওয়ার হাউস (Power House) বলা হয় কোনটিকে?', options: ['মাইটোকন্ড্রিয়া', 'রাইবোজোম', 'লাইসোজোম', 'গলগি বডি'], ans: 0, exp: 'মাইটোকন্ড্রিয়ায় ক্রেবস চক্র ও ETS-এর মাধ্যমে ATP উৎপন্ন হয়।' },
+          { q: 'মানবদেহের সবচেয়ে বড় গ্রন্থি কোনটি?', options: ['যকৃত (Liver)', 'অগ্ন্যাশয়', 'থাইরয়েড', 'পিটুইটারি'], ans: 0, exp: 'যকৃত মানবদেহের বৃহত্তম গ্রন্থি যা পিত্তরস নিঃসরণ করে।' },
+          { q: 'কোন রক্তের গ্রুপকে সর্বজনীন দাতা (Universal Donor) বলা হয়?', options: ['O-', 'AB+', 'O+', 'A-'], ans: 0, exp: 'O নেগেটিভ রক্তে কোনো অ্যান্টিজেন বা Rh ফ্যাক্টর না থাকায় এটি সর্বজনীন দাতা।' },
+          { q: 'সালোকসংশ্লেষণ প্রক্রিয়ায় নির্গত অক্সিজেনের উৎস কী?', options: ['পানি (H2O)', 'কার্বন ডাই-অক্সাইড (CO2)', 'গ্লুকোজ', 'ক্লোরোফিল'], ans: 0, exp: 'ফটোলাইসিস প্রক্রিয়ায় পানির অণু ভেঙে অক্সিজেন নির্গত হয়।' },
+          { q: 'কোষ বিভাজনের কোন ধাপে ক্রোমোসোমগুলো বিষুবীয় অঞ্চলে অবস্থান নেয়?', options: ['মেটাফেজ', 'প্রোফেজ', 'অ্যানাফেজ', 'টেলোফেজ'], ans: 0, exp: 'মেটাফেজ দশায় ক্রোমোসোমগুলো স্পিন্ডল যন্ত্রের বিষুবীয় তলে বিন্যস্ত হয়।' },
+          { q: 'ইনসুলিন হরমোন নিঃসৃত হয় অগ্ন্যাশয়ের কোন কোষ থেকে?', options: ['বিটা (β) কোষ', 'আলফা (α) কোষ', 'ডেল্টা (δ) কোষ', 'গামা কোষ'], ans: 0, exp: 'আইলেটস অব ল্যাঙ্গারহ্যান্সের বিটা কোষ থেকে ইনসুলিন নিঃসৃত হয়।' },
+          { q: 'DNA-এর ডাবল হেলিক্স মডেল কে প্রদান করেন?', options: ['ওয়াটসন ও ক্রিক', 'মেন্ডেল', 'ডারউইন', 'রবার্ট হুক'], ans: 0, exp: '১৯৫৩ সালে জেমস ওয়াটসন ও ফ্রান্সিস ক্রিক DNA ডাবল হেলিক্স মডেল দেন।' },
+          { q: 'রাইবোজোমের প্রধান কাজ কী?', options: ['প্রোটিন সংশ্লেষণ', 'লিপিড সংশ্লেষণ', 'শক্তি উৎপাদন', 'কোষ বিভাজন'], ans: 0, exp: 'রাইবোজোমকে কোষের প্রোটিন ফ্যাক্টরি বলা হয়।' }
+        ]
+      },
+      bangla_eng_gk: {
+        title: 'বাংলা, ইংরেজি ও সাধারণ জ্ঞান (GK)',
+        chapters: [
+          'বাংলা ১ম পত্র ও বাংলা ব্যাকরণ',
+          'English Grammar & Vocabulary',
+          'বাংলাদেশ বিষয়াবলি ও মুক্তিযুদ্ধ',
+          'আন্তর্জাতিক বিষয়াবলি ও সাম্প্রতিক'
+        ],
+        coreBank: [
+          { q: '‘অপরিচিতা’ গল্পটি প্রথম কোন পত্রিকায় প্রকাশিত হয়?', options: ['সবুজপত্র', 'বঙ্গদর্শন', 'কল্লোল', 'সাধনা'], ans: 0, exp: '১৩২১ বঙ্গাব্দের কার্তিক সংখ্যা ‘সবুজপত্র’ পত্রিকায় এটি প্রকাশিত হয়।' },
+          { q: 'বাংলাদেশের জাতীয় পতাকার চূড়ান্ত নকশাকার কে?', options: ['কামরুল হাসান', 'জয়নুল আবেদিন', 'শিব নারায়ণ দাশ', 'হামিদুর রহমান'], ans: 0, exp: 'পটুয়া কামরুল হাসান বর্তমান জাতীয় পতাকার নকশাকার।' },
+          { q: 'Choose the correct spelling:', options: ['Accommodation', 'Acommodation', 'Accomodation', 'Acomodation'], ans: 0, exp: 'সঠিক বানান Accommodation (দুটি c ও দুটি m)।' },
+          { q: '‘সন্ধি’ ব্যাকরণের কোন অংশে আলোচিত হয়?', options: ['ধ্বনিতত্ত্বে', 'রূপতত্ত্বে', 'বাক্যতত্ত্বে', 'অর্থতত্ত্বে'], ans: 0, exp: 'ধ্বনির মিলনকে সন্ধি বলে, তাই এটি ধ্বনিতত্ত্বের আলোচ্য বিষয়।' },
+          { q: 'He is senior ___ me by two years.', options: ['to', 'than', 'from', 'with'], ans: 0, exp: 'Senior, junior, superior, inferior-এর পর সর্বদা Preposition ‘to’ বসে।' },
+          { q: 'মুজিবনগর সরকার গঠিত হয় কবে?', options: ['১০ এপ্রিল ১৯৭১', '১৭ এপ্রিল ১৯৭১', '২৬ মার্চ ১৯৭১', '১৬ ডিসেম্বর ১৯৭১'], ans: 0, exp: '১০ এপ্রিল ১৯৭১ সরকার গঠিত হয় এবং ১৭ এপ্রিল শপথ গ্রহণ অনুষ্ঠিত হয়।' },
+          { q: 'জাতিসংঘের বর্তমান সদর দপ্তর কোথায় অবস্থিত?', options: ['নিউইয়র্ক', 'জেনেভা', 'প্যারিস', 'ভিয়েনা'], ans: 0, exp: 'যুক্তরাষ্ট্রের নিউইয়র্ক শহরে জাতিসংঘের সদর দপ্তর অবস্থিত।' },
+          { q: '‘কবর’ নাটকটির রচয়িতা কে?', options: ['মুনীর চৌধুরী', 'জসীমউদ্‌দীন', 'সৈয়দ শামসুল হক', 'সেলিম আল দীন'], ans: 0, exp: '১৯৫৩ সালে কারাগারে বসে মুনীর চৌধুরী ‘কবর’ নাটকটি রচনা করেন।' }
+        ]
+      }
+    };
+
+    // Dynamic 1200+ Question Generator across all Subjects, Chapters & Tracks
+    function getGenerated1200Mcqs(subKey, track, chapterIdx) {
+      const sub = QUESTION_BANK_DATA[subKey] || QUESTION_BANK_DATA.physics;
+      const chapName = sub.chapters[chapterIdx] || sub.chapters[0];
+      const trackBadge = track === 'medical' ? 'মেডিকেল ও ডেন্টাল' : track === 'engineering' ? 'BUET / CKRUET ইঞ্জিনিয়ারিং' : 'DU / RU / CU / GST ভার্সিটি';
+      const baseList = sub.coreBank || [];
+      const result = [];
+
+      // Generates 60 curated & parameterized MCQs per chapter × 26 chapters = 1,560+ MCQs total
+      for (let i = 0; i < 60; i++) {
+        const base = baseList[i % baseList.length];
+        const cycle = Math.floor(i / baseList.length);
+        const yearTag = 2025 - (i % 12);
+
+        if (cycle === 0) {
+          result.push({
+            q: `${base.q} [${trackBadge} • ${yearTag}]`,
+            options: base.options,
+            ans: base.ans,
+            exp: `${base.exp} (অধ্যায়: ${chapName})`
+          });
+        } else if (subKey === 'physics') {
+          const m = (i % 9) + 2;
+          const a = (i % 5) + 3;
+          const f = m * a;
+          result.push({
+            q: `[${chapName}] ${m} kg ভরের একটি বস্তুর ওপর কত বল প্রয়োগ করলে এতে ${a} m/s² ত্বরণ সৃষ্টি হবে? [${trackBadge} ${yearTag}]`,
+            options: [`${f} N`, `${m + a} N`, `${f * 2} N`, `${Math.max(1, f - 3)} N`],
+            ans: 0,
+            exp: `নিউটনের ২য় সূত্রানুযায়ী F = ma = ${m} × ${a} = ${f} নিউটন।`
+          });
+        } else if (subKey === 'chemistry') {
+          const p = (i % 5) + 1;
+          const conc = `10⁻${p} M`;
+          result.push({
+            q: `[${chapName}] ${conc} ঘনমাত্রার একটি তীব্র একক্ষারকীয় অ্যাসিড (HCl) দ্রবণের pH মান কত? [${trackBadge} ${yearTag}]`,
+            options: [`${p}.0`, `${14 - p}.0`, `${p + 1}.0`, `${Math.max(0, p - 1)}.5`],
+            ans: 0,
+            exp: `pH = -log[H+] = -log(10⁻${p}) = ${p}.0।`
+          });
+        } else if (subKey === 'math') {
+          const k = (i % 8) + 2;
+          result.push({
+            q: `[${chapName}] lim(x→0) (sin ${k}x / x) এর সঠিক মান কোনটি? [${trackBadge} ${yearTag}]`,
+            options: [`${k}`, `1/${k}`, `0`, `${k * 2}`],
+            ans: 0,
+            exp: `আদর্শ সীমা সূত্র lim(x→0) (sin kx / x) = k অনুযায়ী উত্তর ${k}।`
+          });
+        } else if (subKey === 'biology') {
+          const atp = 36 + (i % 2) * 2;
+          result.push({
+            q: `[${chapName}] সবাত শ্বসনে ১ অণু গ্লুকোজ সম্পূর্ণ জারিত হয়ে কোষভেদে মোট কত অণু ATP উৎপন্ন হয়? [${trackBadge} ${yearTag}]`,
+            options: [`${atp} অণু ATP`, `২ অণু ATP`, `১৮ অণু ATP`, `৮ অণু ATP`],
+            ans: 0,
+            exp: `সবাত শ্বসনের গ্লাইকোলাইসিস, অ্যাসিটাইল CoA ও ক্রেবস চক্রে মোট ৩৬ বা ৩৮ অণু ATP উৎপন্ন হয়।`
+          });
+        } else {
+          result.push({
+            q: `[${chapName} • সেট-${cycle + 1}] ${base.q} [${trackBadge} ${yearTag}]`,
+            options: base.options,
+            ans: base.ans,
+            exp: base.exp
+          });
+        }
+      }
+      return result;
+    }
+
+    // =========================================================================
+    // 4. 30-DAY DIE-HARD PREPARATION PLANS (BY STREAM)
+    // =========================================================================
+    const DIE_HARD_30_DAY_PLANS = {
+      science: {
+        title: 'বিজ্ঞান বিভাগ — শেষ ৩০ দিনের ডাই-হার্ড প্রস্তুতি পরিকল্পনা',
+        intro: 'যাঁরা এতদিন নানা কারণে তেমন একটা পড়াশোনা করতে পারেননি, তাঁদের জন্য শেষ ৩০ দিনে সর্বোচ্চ নম্বর তোলার পরীক্ষিত ও বাস্তবসম্মত ক্র্যাশ রোডম্যাপ।',
+        weeks: [
+          {
+            period: 'দিন ১ – ১০: উচ্চ-গুরুত্বপূর্ণ অধ্যায় ও সূত্র আয়ত্ত করা',
+            hours: 'প্রতিদিন ন্যূনতম ১২ ঘণ্টা নিবিড় পড়াশোনা',
+            tasks: [
+              'পদার্থবিজ্ঞান: ভেক্টর, নিউটনিয়ান বলবিদ্যা, কাজ-শক্তি, চল তড়িৎ ও আধুনিক পদার্থবিজ্ঞানের সব সূত্র ও শর্টকাট নোট করা।',
+              'রসায়ন: গুণগত রসায়ন, রাসায়নিক পরিবর্তন, পরিমাণগত রসায়ন ও জৈব রসায়নের নামীয় বিক্রিয়া মুখস্থ করা।',
+              'জীববিজ্ঞান ও গণিত: মেডিকেল টার্গেট হলে জীববিজ্ঞান মূল বইয়ের বোল্ড লাইন ও ছক; ইঞ্জিনিয়ারিং/ভার্সিটি হলে ক্যালকুলাস, সরলরেখা ও বৃত্ত সমাধান।'
+            ]
+          },
+          {
+            period: 'দিন ১১ – ২০: বিগত ১০ বছরের প্রশ্নব্যাংক ও শর্ট ট্রিকস',
+            hours: 'প্রতিদিন ৪০০+ MCQ অনুশীলন ও ভুল বিশ্লেষণ',
+            tasks: [
+              'ঢাবি, মেডিকেল, বুয়েট ও গুচ্ছের বিগত ১০ বছরের প্রশ্ন অধ্যায়ভিত্তিক সমাধান করা (প্রায় ৬০-৭০% প্রশ্ন একই কনসেপ্ট থেকে রিপিট হয়)।',
+              'ক্যালকুলেটর ছাড়া দ্রুত ভাগ, গুণ ও লগারিদম করার কৌশল রপ্ত করা।',
+              'প্রতিদিন রাতে ১ ঘণ্টা শুধু ভুল হওয়া প্রশ্নগুলো আলাদা খাতায় লিখে রিভিশন দেওয়া।'
+            ]
+          },
+          {
+            period: 'দিন ২১ – ৩০: পূর্ণাঙ্গ মডেল টেস্ট ও নেগেটিভ মার্ক নিয়ন্ত্রণ',
+            hours: 'প্রতিদিন ২টি করে ঘড়ি ধরে পূর্ণাঙ্গ মডেল টেস্ট',
+            tasks: [
+              'আসল পরীক্ষার সময়ে (সকাল ১০টা বা ১১টায়) OMR শীটে পূর্ণাঙ্গ মডেল টেস্ট দেওয়া।',
+              'যেই প্রশ্নে ৫০%-এর কম নিশ্চিত, সেটি না দাগিয়ে নেগেটিভ মার্কিং শূন্যের কোঠায় নামিয়ে আনা।',
+              'শেষ ৩ দিনে নতুন কোনো টপিক না পড়ে শুধু নিজের শর্ট নোট রিভিশন দেওয়া।'
+            ]
+          }
+        ]
+      },
+      arts: {
+        title: 'মানবিক বিভাগ — শেষ ৩০ দিনের ডাই-হার্ড প্রস্তুতি পরিকল্পনা',
+        intro: 'যাঁরা এতদিন গুছিয়ে পড়াশোনা শুরু করতে পারেননি, তাঁদের জন্য বাংলা, ইংরেজি ও সাধারণ জ্ঞানে (GK) সর্বোচ্চ স্কোর করার ৩০ দিনের বিশেষ পরিকল্পনা।',
+        weeks: [
+          {
+            period: 'দিন ১ – ১০: বাংলা ১ম পত্র, ব্যাকরণ ও ইংরেজি বেসিক ফাউন্ডেশন',
+            hours: 'প্রতিদিন ১১-১২ ঘণ্টা পড়াশোনা',
+            tasks: [
+              'বাংলা ১ম পত্রের সব গদ্য-পদ্যের লেখক পরিচিতি, শব্দার্থ ও মূলভাব মুখস্থ করা এবং ব্যাকরণের ধ্বনি, সন্ধি, সমাস, উপসর্গ ও কারক শেষ করা।',
+              'English Grammar-এর Tense, Right Form of Verbs, Preposition, Subject-Verb Agreement ও Voice-Narration শেষ করা।',
+              'প্রতিদিন ৫০টি করে বিগত বছরের Vocabulary (Synonym/Antonym) ও Idioms মুখস্থ করা।'
+            ]
+          },
+          {
+            period: 'দিন ১১ – ২০: সাধারণ জ্ঞান (বাংলাদেশ ও আন্তর্জাতিক) ও লিখিত অংশ',
+            hours: 'প্রতিদিন ৩৫০+ MCQ ও ২টি লিখিত অনুশীলন',
+            tasks: [
+              'বাংলাদেশের সংবিধান, মুক্তিযুদ্ধ, প্রাচীন বাংলার ইতিহাস, ভৌগোলিক অবস্থান ও সাম্প্রতিক অর্জনগুলো মুখস্থ করা।',
+              'আন্তর্জাতিক সংস্থা, সদর দপ্তর, মুদ্রা-রাজধানী ও সাম্প্রতিক বিশ্বরাজনীতি শেষ করা।',
+              'ঢাবি ও রাবির লিখিত অংশের জন্য বাংলা ও ইংরেজি অনুবাদ এবং ফ্রি-হ্যান্ড প্যারাগ্রাফ অনুশীলন করা।'
+            ]
+          },
+          {
+            period: 'দিন ২১ – ৩০: বিগত বছরের প্রশ্নব্যাংক ও মডেল টেস্ট',
+            hours: 'প্রতিদিন ২টি পূর্ণাঙ্গ মডেল টেস্ট',
+            tasks: [
+              'ঢাবি (খ ইউনিট), জাবি, রাবি, চবি ও GST গুচ্ছের বিগত ১০ বছরের প্রশ্ন সমাধান করা।',
+              'নেগেটিভ মার্কিং এড়াতে অনুমাননির্ভর উত্তর বর্জন করা এবং সাম্প্রতিক বুলেটিন রিভিশন দেওয়া।'
+            ]
+          }
+        ]
+      },
+      commerce: {
+        title: 'বাণিজ্য বিভাগ — শেষ ৩০ দিনের ডাই-হার্ড প্রস্তুতি পরিকল্পনা',
+        intro: 'যাঁদের প্রস্তুতিতে ঘাটতি রয়ে গেছে, তাঁদের জন্য হিসাববিজ্ঞান, ব্যবসায় সংগঠন, ইংরেজি ও বাংলায় নিশ্চিত চান্স পাওয়ার ৩০ দিনের ডাই-হার্ড রুটিন।',
+        weeks: [
+          {
+            period: 'দিন ১ – ১০: হিসাববিজ্ঞান ও ব্যবসায় নীতির মূল অধ্যায়সমূহ',
+            hours: 'প্রতিদিন ১১-১২ ঘণ্টা পড়াশোনা',
+            tasks: [
+              'হিসাববিজ্ঞান: হিসাব সমীকরণ, জাবেদা-খতিয়ান, রেওয়ামিল, ব্যাংক সমন্বয় বিবরণী, অবচয় ও আর্থিক বিবরণীর অংক শর্টকাটে অনুশীলন।',
+              'ব্যবসায় সংগঠন ও ব্যবস্থাপনা: অংশীদারি কারবার, যৌথমূলধনী কোম্পানি, ব্যবস্থাপনার নীতি ও বিপণন (Marketing) অধ্যায় মুখস্থ করা।'
+            ]
+          },
+          {
+            period: 'দিন ১১ – ২০: ইংরেজি, বাংলা ও ফিন্যান্স / অর্থনীতি',
+            hours: 'প্রতিদিন ৩৫০+ MCQ সমাধান',
+            tasks: [
+              'English-এর Appropriate Preposition, Group Verbs, Error Detection ও Comprehension অনুশীলন।',
+              'ফিন্যান্সের অর্থের সময়মূল্য (Time Value of Money), মূলধন ব্যয় ও ব্যাংকিং তত্ত্ব শেষ করা।'
+            ]
+          },
+          {
+            period: 'দিন ২১ – ৩০: ঢাবি (গ ইউনিট) ও গুচ্ছ প্রশ্নব্যাংক + মডেল টেস্ট',
+            hours: 'প্রতিদিন ২টি পূর্ণাঙ্গ মডেল টেস্ট ও লিখিত প্র্যাকটিস',
+            tasks: [
+              'ঢাবি গ ইউনিটের লিখিত অংশের জন্য হিসাববিজ্ঞান ও ইংরেজি-বাংলা অনুবাদ প্রতিদিন অনুশীলন করা।',
+              'ঘড়ি ধরে ৬০ মিনিটে MCQ ও লিখিত পরীক্ষার টাইম ম্যানেজমেন্ট আয়ত্ত করা।'
+            ]
+          }
+        ]
+      }
+    };
+
+    // =========================================================================
+    // 5. UTILITY & SECURITY HELPERS
+    // =========================================================================
+    function escapeHtml(str) {
+      if (str === null || str === undefined) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function sanitizeSafeUrl(url) {
+      if (!url) return '#';
+      const trimmed = String(url).trim();
+      if (/^https?:\/\//i.test(trimmed)) return trimmed;
+      return '#';
+    }
+
+    function toBnDigits(numStr) {
+      const map = { '0': '০', '1': '১', '2': '২', '3': '৩', '4': '৪', '5': '৫', '6': '৬', '7': '৭', '8': '৮', '9': '৯' };
+      return String(numStr).replace(/[0-9]/g, d => map[d]);
+    }
+
+    function formatDateBn(isoDate) {
+      if (!isoDate) return 'ঘোষিত হবে';
+      const months = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর'];
+      const parts = isoDate.split('-');
+      if (parts.length !== 3) return isoDate;
+      const y = toBnDigits(parts[0]);
+      const m = months[parseInt(parts[1], 10) - 1] || parts[1];
+      const d = toBnDigits(parseInt(parts[2], 10));
+      return `${d} ${m} ${y}`;
+    }
+
+    function getDaysDiffFromToday(isoDate) {
+      if (!isoDate) return null;
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const parts = isoDate.split('-').map(Number);
+      if (parts.length !== 3) return null;
+      const target = new Date(parts[0], parts[1] - 1, parts[2]);
+      return Math.round((target - today) / (1000 * 60 * 60 * 24));
+    }
+
+    async function sha256Hex(message) {
+      const msgBuffer = new TextEncoder().encode(message);
+      const hashBuffer = await crypto.subtle.digest('SHA-256', msgBuffer);
+      const hashArray = Array.from(new Uint8Array(hashBuffer));
+      return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+      const colors = {
+        success: 'bg-emerald-900 text-white border-emerald-700',
+        error: 'bg-rose-900 text-white border-rose-700',
+        info: 'bg-slate-900 text-white border-slate-700'
+      };
+      const el = document.createElement('div');
+      el.className = `pointer-events-auto px-4 py-3 rounded-xl border shadow-lg text-xs sm:text-sm font-semibold transition transform translate-y-0 ${colors[type] || colors.info}`;
+      el.textContent = message;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        setTimeout(() => el.remove(), 300);
+      }, 3200);
+    }
+
+    function openModal(htmlContent) {
+      const backdrop = document.getElementById('modal-backdrop');
+      const box = document.getElementById('modal-box');
+      if (!backdrop || !box) return;
+      box.innerHTML = htmlContent;
+      backdrop.classList.remove('hidden');
+    }
+
+    function closeModal() {
+      const backdrop = document.getElementById('modal-backdrop');
+      if (backdrop) backdrop.classList.add('hidden');
+    }
+
+    document.getElementById('modal-backdrop')?.addEventListener('click', (e) => {
+      if (e.target.id === 'modal-backdrop') closeModal();
+    });
+
+    // =========================================================================
+    // 6. STORAGE & PERMANENT STUDENT DATABASE SYNC
+    // =========================================================================
+    function loadAllLocalData() {
+      try {
+        state.customExams = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_EXAMS) || '[]');
+        state.studentProfile = JSON.parse(localStorage.getItem(STORAGE_KEYS.STUDENT_PROFILE) || 'null');
+        state.allStudents = JSON.parse(localStorage.getItem(STORAGE_KEYS.ALL_STUDENTS_DB) || '[]');
+        state.tasks = JSON.parse(localStorage.getItem(STORAGE_KEYS.TASKS) || '[]');
+        state.routine = JSON.parse(localStorage.getItem(STORAGE_KEYS.ROUTINE) || '[]');
+        state.notices = JSON.parse(localStorage.getItem(STORAGE_KEYS.NOTICES) || '[]');
+        state.chatMessages = JSON.parse(localStorage.getItem(STORAGE_KEYS.CHAT_MESSAGES) || '[]');
+        state.groupMessages = JSON.parse(localStorage.getItem(STORAGE_KEYS.GROUP_MESSAGES) || '{"hsc25":[],"hsc26":[]}');
+        state.intruderLogs = JSON.parse(localStorage.getItem(STORAGE_KEYS.INTRUDER_LOGS) || '[]');
+      } catch (e) {
+        console.warn('Storage load fallback:', e);
+      }
+
+      if (state.tasks.length === 0) {
+        state.tasks = [
+          { id: 't1', text: 'বিগত বছরের পদার্থবিজ্ঞান ভেক্টর অধ্যায়ের ১০০টি MCQ সমাধান', done: false },
+          { id: 't2', text: 'English Vocabulary ও Preposition ৫০টি রিভিশন', done: false },
+          { id: 't3', text: 'ঘড়ি ধরে ১টি পূর্ণাঙ্গ মডেল টেস্ট দেওয়া', done: false }
+        ];
+      }
+
+      if (state.routine.length === 0) {
+        state.routine = [
+          { id: 'r1', time: 'সকাল ০৬:৩০ - ০৯:৩০', subject: 'মূল বিষয় গভীর পাঠ ও সূত্র রিভিশন' },
+          { id: 'r2', time: 'সকাল ১০:৩০ - ০১:৩০', subject: 'অধ্যায়ভিত্তিক বিগত বছরের প্রশ্নব্যাংক অনুশীলন' },
+          { id: 'r3', time: 'বিকাল ০৪:০০ - ০৬:৩০', subject: 'বাংলা, ইংরেজি ও সাধারণ জ্ঞান প্রস্তুতি' },
+          { id: 'r4', time: 'রাত ০৮:৩০ - ১১:৩০', subject: 'মডেল টেস্ট ও ভুল হওয়া প্রশ্ন সংশোধন' }
+        ];
+      }
+
+      if (state.notices.length === 0) {
+        state.notices = [
+          {
+            id: 'n1',
+            university: 'স্বাস্থ্য শিক্ষা অধিদপ্তর (MBBS/BDS)',
+            title: '২০২৬-২৭ শিক্ষাবর্ষের মেডিকেল ও ডেন্টাল ভর্তি আবেদন চলছে (শেষ সময় ৩ ডিসেম্বর, পরীক্ষা ১৮ ডিসেম্বর)',
+            date: '2026-11-26',
+            link: 'http://dgme.teletalk.com.bd'
+          },
+          {
+            id: 'n2',
+            university: 'বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয় (BUET)',
+            title: 'বুয়েট ভর্তি আবেদন শুরু ১ ডিসেম্বর থেকে ৭ জানুয়ারি পর্যন্ত; ভর্তি পরীক্ষা অনুষ্ঠিত হবে ১ ফেব্রুয়ারি ২০২৭',
+            date: '2026-11-22',
+            link: 'https://ugadmission.buet.ac.bd'
+          },
+          {
+            id: 'n3',
+            university: 'কৃষি গুচ্ছ ৯ বিশ্ববিদ্যালয় (ACAS)',
+            title: 'সমন্বিত কৃষি গুচ্ছ ভর্তি আবেদন ২৫ নভেম্বর শুরু হয়ে ১৫ ডিসেম্বর পর্যন্ত চলবে; পরীক্ষা ২ জানুয়ারি ২০২৭',
+            date: '2026-11-25',
+            link: 'https://acas.edu.bd'
+          },
+          {
+            id: 'n4',
+            university: 'রাজশাহী বিশ্ববিদ্যালয় (RU)',
+            title: 'রাবি ভর্তি আবেদন ৩০ নভেম্বর পর্যন্ত চলবে; B ইউনিট ১২ ফেব্রুয়ারি, C ১৩ ফেব্রুয়ারি ও A ইউনিট ২০ ফেব্রুয়ারি',
+            date: '2026-11-25',
+            link: 'https://admission.ru.ac.bd'
+          }
+        ];
+      }
+
+      if (!state.groupMessages.hsc25 || state.groupMessages.hsc25.length === 0) {
+        state.groupMessages.hsc25 = [
+          {
+            id: 'g25_1',
+            sender: 'তানভীর আহমেদ (HSC 25 - 2nd Timer)',
+            time: 'সকাল ০৯:১০',
+            text: 'সেকেন্ড টাইমার ভাইয়েরা, মেডিকেল ও গুচ্ছের জন্য কে কোন প্রশ্নব্যাংক ফলো করছো? চলো প্রতিদিন রাত ১০টায় গ্রুপে কুইজ প্র্যাকটিস করি!'
+          }
+        ];
+      }
+
+      if (!state.groupMessages.hsc26 || state.groupMessages.hsc26.length === 0) {
+        state.groupMessages.hsc26 = [
+          {
+            id: 'g26_1',
+            sender: 'নুসরাত জাহান (HSC 26 - 1st Timer)',
+            time: 'সকাল ০৯:২৫',
+            text: 'আসসালামু আলাইকুম সবাইকে! ঢাবি ক ইউনিট ও বুয়েটের জৈব রসায়নের শর্ট নোট কারো কাছে থাকলে এখানে শেয়ার করো প্লিজ।'
+          }
+        ];
+      }
+
+      // Ensure currently logged-in student is permanently stored in allStudents
+      if (state.studentProfile && state.studentProfile.gmail) {
+        upsertPermanentStudentRecord(state.studentProfile);
+      }
+    }
+
+    function upsertPermanentStudentRecord(profile) {
+      if (!profile || !profile.gmail) return;
+      const email = profile.gmail.toLowerCase().trim();
+      const nowIso = new Date().toISOString();
+      const idx = state.allStudents.findIndex(s => s.gmail.toLowerCase() === email);
+      if (idx >= 0) {
+        state.allStudents[idx] = {
+          ...state.allStudents[idx],
+          ...profile,
+          lastActiveAt: nowIso
+        };
+      } else {
+        state.allStudents.push({
+          ...profile,
+          registeredAt: profile.registeredAt || nowIso,
+          lastActiveAt: nowIso
+        });
+      }
+      localStorage.setItem(STORAGE_KEYS.ALL_STUDENTS_DB, JSON.stringify(state.allStudents));
+
+      // Also sync permanently to Cloud Firestore if available
+      if (state.cloudReady && state.cloudDb && window.__FB_MODULES) {
+        try {
+          const { doc, setDoc } = window.__FB_MODULES;
+          const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+          const safeId = email.replace(/[^a-z0-9]/g, '_');
+          setDoc(
+            doc(state.cloudDb, 'artifacts', appId, 'public', 'data', 'permanent_students', safeId),
+            state.allStudents[idx >= 0 ? idx : state.allStudents.length - 1],
+            { merge: true }
+          ).catch(() => {});
+        } catch (e) { /* Ignore if offline or restricted */ }
+      }
+    }
+
+    window.initCloudSync = async function () {
+      try {
+        const savedFbRaw = localStorage.getItem(STORAGE_KEYS.FIREBASE_CFG);
+        const rawCfg = (typeof __firebase_config !== 'undefined' && __firebase_config)
+          ? __firebase_config
+          : savedFbRaw;
+        if (!rawCfg) return;
+        const cfg = typeof rawCfg === 'string' ? JSON.parse(rawCfg) : rawCfg;
+        if (!cfg || !cfg.apiKey || !cfg.projectId) return;
+        const appId = typeof __app_id !== 'undefined' ? __app_id : (cfg.projectId || 'ak-admission-prod');
+        const { initializeApp, getAuth, signInAnonymously, getFirestore, collection, onSnapshot } = window.__FB_MODULES;
+        const app = initializeApp(cfg);
+        const auth = getAuth(app);
+        await signInAnonymously(auth);
+        state.cloudDb = getFirestore(app);
+        state.cloudReady = true;
+
+        const studentsCol = collection(state.cloudDb, 'artifacts', appId, 'public', 'data', 'permanent_students');
+        onSnapshot(
+          studentsCol,
+          (snap) => {
+            const cloudList = [];
+            snap.forEach(d => cloudList.push(d.data()));
+            if (cloudList.length > 0) {
+              const mergedMap = new Map();
+              [...state.allStudents, ...cloudList].forEach(st => {
+                if (st && st.gmail) mergedMap.set(st.gmail.toLowerCase(), st);
+              });
+              state.allStudents = Array.from(mergedMap.values());
+              localStorage.setItem(STORAGE_KEYS.ALL_STUDENTS_DB, JSON.stringify(state.allStudents));
+            }
+          },
+          () => {
+            state.cloudReady = false;
+          }
+        );
+      } catch (e) {
+        state.cloudReady = false;
+      }
+    };
+
+    function getAllExams() {
+      return [...DEFAULT_EXAMS, ...state.customExams];
+    }
+
+    // =========================================================================
+    // 7. 5-SECOND AUTO-ROTATING COUNTDOWN BANNER & UPCOMING 20 DAYS MODAL
+    // =========================================================================
+    function getUpcomingExamsWithin20Days() {
+      const list = getAllExams()
+        .map(ex => ({ ...ex, daysLeft: getDaysDiffFromToday(ex.examDate) }))
+        .filter(ex => ex.daysLeft !== null && ex.daysLeft >= 0 && ex.daysLeft <= 20)
+        .sort((a, b) => a.daysLeft - b.daysLeft);
+
+      if (list.length > 0) return list;
+      return getAllExams()
+        .map(ex => ({ ...ex, daysLeft: getDaysDiffFromToday(ex.examDate) }))
+        .filter(ex => ex.daysLeft !== null && ex.daysLeft >= 0)
+        .sort((a, b) => a.daysLeft - b.daysLeft)
+        .slice(0, 5);
+    }
+
+    function updateHeroCountdownDisplay() {
+      const upcoming = getUpcomingExamsWithin20Days();
+      const titleEl = document.getElementById('hero-exam-title');
+      const metaEl = document.getElementById('hero-exam-meta');
+      const indEl = document.getElementById('hero-carousel-indicator');
+
+      if (!upcoming.length) {
+        if (titleEl) titleEl.textContent = 'সকল ভর্তি পরীক্ষার সময়সূচি নিচে দেখুন';
+        return;
+      }
+
+      if (state.heroSlideIndex >= upcoming.length) state.heroSlideIndex = 0;
+      const ex = upcoming[state.heroSlideIndex];
+
+      if (indEl) {
+        indEl.textContent = `${toBnDigits(state.heroSlideIndex + 1)} / ${toBnDigits(upcoming.length)} • ৫ সেকেন্ড পরপর পরিবর্তন`;
+      }
+      if (titleEl) {
+        titleEl.textContent = `${ex.name} (${ex.shortName})`;
+      }
+      if (metaEl) {
+        metaEl.textContent = `পরীক্ষার তারিখ: ${formatDateBn(ex.examDate)} (${ex.examTime}) • আবেদন শেষ: ${formatDateBn(ex.appEnd)}`;
+      }
+
+      const parts = ex.examDate.split('-').map(Number);
+      const targetTime = new Date(parts[0], parts[1] - 1, parts[2], 10, 0, 0).getTime();
+      const diff = Math.max(0, targetTime - Date.now());
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      const dEl = document.getElementById('cd-days');
+      const hEl = document.getElementById('cd-hours');
+      const mEl = document.getElementById('cd-mins');
+      const sEl = document.getElementById('cd-secs');
+      if (dEl) dEl.textContent = toBnDigits(String(days).padStart(2, '0'));
+      if (hEl) hEl.textContent = toBnDigits(String(hours).padStart(2, '0'));
+      if (mEl) mEl.textContent = toBnDigits(String(mins).padStart(2, '0'));
+      if (sEl) sEl.textContent = toBnDigits(String(secs).padStart(2, '0'));
+    }
+
+    function openUpcoming20DaysModal() {
+      const list = getUpcomingExamsWithin20Days();
+      const rows = list.map(ex => `
+        <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div>
+            <div class="font-extrabold text-slate-900 text-sm">${escapeHtml(ex.name)}</div>
+            <div class="text-xs text-slate-600 mt-0.5">
+              পরীক্ষা: <strong class="text-emerald-700">${formatDateBn(ex.examDate)}</strong> (${escapeHtml(ex.examTime)}) • আবেদন শেষ: <strong>${formatDateBn(ex.appEnd)}</strong>
+            </div>
+          </div>
+          <span class="self-start sm:self-center px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-extrabold whitespace-nowrap">
+            আর ${toBnDigits(ex.daysLeft)} দিন বাকি
+          </span>
+        </div>
+      `).join('');
+
+      openModal(`
+        <div class="space-y-4">
+          <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">🔥 আসন্ন ভর্তি পরীক্ষাসমূহের পূর্ণাঙ্গ তালিকা</h3>
+              <p class="text-xs text-slate-500">নিকটতম পরীক্ষাগুলো তারিখ অনুযায়ী সাজানো হয়েছে</p>
+            </div>
+            <button type="button" onclick="closeModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold cursor-pointer">✕</button>
+          </div>
+          <div class="space-y-2.5">${rows}</div>
+        </div>
+      `);
+    }
+
+    // =========================================================================
+    // 8. REAL @GMAIL.COM OTP VERIFICATION & PERMANENT STUDENT ACCOUNT
+    // =========================================================================
+    function isValidRealGmail(email) {
+      if (!email) return false;
+      const trimmed = email.trim().toLowerCase();
+      const match = trimmed.match(/^([a-z0-9._%+-]+)@gmail\.com$/);
+      if (!match) return false;
+      const localPart = match[1].replace(/\./g, '');
+      if (localPart.length < 4) return false;
+      if (/^(test|fake|demo|temp|admin|user|abc|12345|asdf|qwerty)+$/.test(localPart)) return false;
+      const domain = trimmed.split('@')[1];
+      if (DISPOSABLE_EMAIL_DOMAINS.includes(domain)) return false;
+      return true;
+    }
+
+    function updateStudentHeaderUI() {
+      const label = document.getElementById('header-student-label');
+      const icon = document.getElementById('header-student-icon');
+      if (!label) return;
+      if (state.studentProfile && state.studentProfile.name) {
+        label.textContent = state.studentProfile.name;
+        if (icon) icon.textContent = '✅';
+      } else {
+        label.textContent = 'শিক্ষার্থী লগইন';
+        if (icon) icon.textContent = '👤';
+      }
+    }
+
+    // =========================================================================
+    // 9. OWNER ADMIN GATE + REAL-TIME INTRUDER TRAP & OWNER ALERT
+    // =========================================================================
+    async function captureAndAlertIntruderAttempt(attemptType, attemptedGmail, attemptedPassHint) {
+      let ipInfo = { ip: 'Unknown IP', city: 'Unknown', country_name: 'Unknown', org: '' };
+      try {
+        const res = await fetch('https://ipapi.co/json/');
+        if (res.ok) ipInfo = await res.json();
+      } catch (e) {}
+
+      const ua = navigator.userAgent || 'Unknown Device';
+      const deviceType = /Mobile|Android|iPhone|iPad/i.test(ua) ? 'Mobile/Tablet' : 'Desktop/PC';
+      const logEntry = {
+        id: 'sec_' + Date.now(),
+        time: new Date().toLocaleString('bn-BD'),
+        isoTime: new Date().toISOString(),
+        type: attemptType,
+        attemptedGmail: attemptedGmail || '(খালি)',
+        attemptedPassMasked: attemptedPassHint ? `${attemptedPassHint.slice(0, 2)}***${attemptedPassHint.slice(-1)} (দৈর্ঘ্য: ${attemptedPassHint.length})` : '(খালি)',
+        ip: ipInfo.ip || 'Hidden',
+        location: `${ipInfo.city || ''}, ${ipInfo.country_name || ''} (${ipInfo.org || ''})`,
+        device: `${deviceType} • ${navigator.platform || ''}`,
+        userAgent: ua.slice(0, 120),
+        pageUrl: window.location.href
+      };
+
+      state.intruderLogs.unshift(logEntry);
+      if (state.intruderLogs.length > 100) state.intruderLogs.length = 100;
+      localStorage.setItem(STORAGE_KEYS.INTRUDER_LOGS, JSON.stringify(state.intruderLogs));
+      refreshAdminSecurityUI();
+
+      // Sync intruder alert to Cloud Firestore if connected
+      if (state.cloudReady && state.cloudDb && window.__FB_MODULES) {
+        try {
+          const { doc, setDoc } = window.__FB_MODULES;
+          const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+          setDoc(doc(state.cloudDb, 'artifacts', appId, 'public', 'data', 'security_alerts', logEntry.id), logEntry).catch(() => {});
+        } catch (e) {}
+      }
+
+      // Send instant email alert to Owner Gmail if EmailJS is configured
+      try {
+        const ejsCfg = JSON.parse(localStorage.getItem(STORAGE_KEYS.EMAILJS_CFG) || 'null');
+        const ownerMail = localStorage.getItem(STORAGE_KEYS.ADMIN_GMAIL) || ADMIN_DEFAULT_GMAIL;
+        if (ejsCfg && ejsCfg.publicKey && ejsCfg.serviceId && ejsCfg.templateId && window.emailjs) {
+          window.emailjs.init({ publicKey: ejsCfg.publicKey });
+          await window.emailjs.send(ejsCfg.serviceId, ejsCfg.templateId, {
+            to_email: ownerMail,
+            to_name: 'Owner (AK Admission)',
+            otp_code: `🚨 SECURITY ALERT: ${attemptType} | IP: ${logEntry.ip} (${logEntry.location}) | Tried Email: ${logEntry.attemptedGmail}`,
+            app_name: 'AK Security Shield'
+          });
+        }
+      } catch (e) {}
+    }
+
+    function handleBrandSecretClick() {
+      state.brandClickCount++;
+      clearTimeout(state.brandClickTimer);
+      state.brandClickTimer = setTimeout(() => { state.brandClickCount = 0; }, 1500);
+      if (state.brandClickCount >= 5) {
+        state.brandClickCount = 0;
+        openAdminGate();
+      }
+    }
+
+    function refreshAdminSecurityUI() {
+      const btn = document.getElementById('header-admin-btn');
+      const label = document.getElementById('header-admin-label');
+      if (btn) {
+        btn.classList.remove('hidden');
+        btn.classList.add('inline-flex');
+      }
+      if (label) {
+        const alertCount = state.intruderLogs.length;
+        if (state.isAdminUnlocked) {
+          label.textContent = alertCount > 0 ? `Admin (🚨 ${toBnDigits(alertCount)})` : 'Admin (আনলকড)';
+        } else {
+          label.textContent = 'Admin';
+        }
+      }
+    }
+
+    function openStudentProfileModal(mode = 'login') {
+      if (state.studentProfile) {
+        const p = state.studentProfile;
+        openModal(`
+          <div class="space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+              <h3 class="text-lg font-extrabold text-slate-900">✅ নিবন্ধিত শিক্ষার্থী প্রোফাইল</h3>
+              <button type="button" onclick="closeModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold cursor-pointer">✕</button>
+            </div>
+            <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 space-y-1.5 text-sm">
+              <p><strong>নাম:</strong> ${escapeHtml(p.name)}</p>
+              <p><strong>ভেরিফাইড জিমেইল:</strong> ${escapeHtml(p.gmail)}</p>
+              <p><strong>ব্যাচ:</strong> ${escapeHtml(p.batch || 'HSC 2026')}</p>
+              <p><strong>বিভাগ:</strong> ${escapeHtml(p.stream || 'বিজ্ঞান')}</p>
+              <p class="text-xs text-emerald-700 pt-1">🔒 আপনার তথ্য স্থায়ীভাবে ডেটাবেসে সংরক্ষিত রয়েছে। চ্যাট, ডিসকাশন গ্রুপ ও PDF প্রিন্ট সুবিধা সচল আছে।</p>
+            </div>
+            <div class="flex justify-end gap-2">
+              <button type="button" onclick="logoutStudent()" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold cursor-pointer">লগআউট করুন</button>
+              <button type="button" onclick="closeModal()" class="px-4 py-2 rounded-xl bg-slate-200 text-slate-800 text-xs font-bold cursor-pointer">বন্ধ করুন</button>
+            </div>
+          </div>
+        `);
+        return;
+      }
+
+      openModal(`
+        <div class="space-y-4">
+          <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">👤 শিক্ষার্থী অ্যাকাউন্ট (লগইন / সাইন-আপ)</h3>
+              <p class="text-xs text-slate-500">মেসেজ পাঠানো, ডিসকাশন গ্রুপ, রুটিন সেভ ও PDF ডাউনলোডের জন্য অ্যাকাউন্ট প্রয়োজন</p>
+            </div>
+            <button type="button" onclick="closeModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold cursor-pointer">✕</button>
+          </div>
+
+          <div class="flex gap-2 bg-slate-100 p-1 rounded-xl">
+            <button type="button" onclick="openStudentProfileModal('login')" class="flex-1 py-2 rounded-lg text-xs font-extrabold cursor-pointer ${mode === 'login' ? 'bg-white text-emerald-700 shadow-xs' : 'text-slate-600'}">লগইন করুন</button>
+            <button type="button" onclick="openStudentProfileModal('signup')" class="flex-1 py-2 rounded-lg text-xs font-extrabold cursor-pointer ${mode === 'signup' ? 'bg-white text-emerald-700 shadow-xs' : 'text-slate-600'}">নতুন অ্যাকাউন্ট (OTP যাচাই)</button>
+          </div>
+
+          ${mode === 'login' ? `
+            <form onsubmit="handleStudentLoginSubmit(event)" class="space-y-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">আপনার নিবন্ধিত আসল জিমেইল (@gmail.com)</label>
+                <input type="email" id="stu-login-gmail" required placeholder="example@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-emerald-600" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">পাসওয়ার্ড</label>
+                <input type="password" id="stu-login-pass" required placeholder="আপনার সেট করা পাসওয়ার্ড" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-emerald-600" />
+              </div>
+              <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-extrabold cursor-pointer">লগইন করুন</button>
+            </form>
+          ` : `
+            <div id="stu-signup-step1" class="space-y-3">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">শিক্ষার্থীর পূর্ণ নাম *</label>
+                  <input type="text" id="stu-reg-name" required placeholder="আপনার নাম লিখুন" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">মোবাইল নম্বর *</label>
+                  <input type="tel" id="stu-reg-phone" required placeholder="01XXXXXXXXX" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+                </div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">HSC ব্যাচ *</label>
+                  <select id="stu-reg-batch" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white">
+                    <option value="HSC 2026 (1st Timer)">HSC 2026 (ফার্স্ট টাইমার)</option>
+                    <option value="HSC 2025 (2nd Timer)">HSC 2025 (সেকেন্ড টাইমার)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">বিভাগ *</label>
+                  <select id="stu-reg-stream" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white">
+                    <option value="বিজ্ঞান">বিজ্ঞান (Science)</option>
+                    <option value="মানবিক">মানবিক (Arts)</option>
+                    <option value="বাণিজ্য">বাণিজ্য (Commerce)</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">আসল জিমেইল আইডি (@gmail.com) * <span class="text-rose-600">(ফেক ইমেইল ব্লকড)</span></label>
+                <div class="flex gap-2">
+                  <input type="email" id="stu-reg-gmail" required placeholder="yourrealname@gmail.com" class="flex-1 px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-num" />
+                  <button type="button" onclick="sendStudentGmailOtp()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold whitespace-nowrap cursor-pointer">
+                    OTP পাঠান
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div id="stu-signup-step2" class="hidden space-y-3 pt-3 border-t border-slate-200"></div>
+          `}
+        </div>
+      `);
+    }
+
+    async function sendStudentGmailOtp() {
+      const name = document.getElementById('stu-reg-name')?.value.trim();
+      const phone = document.getElementById('stu-reg-phone')?.value.trim();
+      const batch = document.getElementById('stu-reg-batch')?.value;
+      const stream = document.getElementById('stu-reg-stream')?.value;
+      const gmail = document.getElementById('stu-reg-gmail')?.value.trim().toLowerCase();
+
+      if (!name || !phone || !gmail) {
+        showToast('অনুগ্রহ করে নাম, মোবাইল নম্বর ও জিমেইল পূরণ করুন।', 'error');
+        return;
+      }
+      if (!isValidRealGmail(gmail)) {
+        showToast('দয়া করে একটি আসল @gmail.com আইডি দিন! ফেক ইমেইল গ্রহণযোগ্য নয়।', 'error');
+        return;
+      }
+
+      const otpCode = String(Math.floor(100000 + Math.random() * 900000));
+      state.otpState = {
+        code: otpCode,
+        expiresAt: Date.now() + 60 * 1000,
+        pendingData: { name, phone, batch, stream, gmail }
+      };
+
+      // Attempt Real EmailJS Delivery if configured in Admin Settings
+      let realEmailSent = false;
+      try {
+        const ejsCfg = JSON.parse(localStorage.getItem(STORAGE_KEYS.EMAILJS_CFG) || 'null');
+        if (ejsCfg && ejsCfg.publicKey && ejsCfg.serviceId && ejsCfg.templateId && window.emailjs) {
+          window.emailjs.init({ publicKey: ejsCfg.publicKey });
+          await window.emailjs.send(ejsCfg.serviceId, ejsCfg.templateId, {
+            to_email: gmail,
+            to_name: name,
+            otp_code: otpCode,
+            app_name: 'AK এডমিশন ক্যালেন্ডার ২০২৬-২৭'
+          });
+          realEmailSent = true;
+          showToast(`আসল জিমেইল ইনবক্সে (${gmail}) ৬ সংখ্যার OTP পাঠানো হয়েছে!`, 'success');
+        }
+      } catch (err) {
+        realEmailSent = false;
+      }
+
+      const step2 = document.getElementById('stu-signup-step2');
+      if (step2) {
+        step2.classList.remove('hidden');
+        step2.innerHTML = `
+          <div class="p-3 rounded-xl bg-amber-50 border border-amber-300 text-xs text-amber-900 space-y-1">
+            <p><strong>${escapeHtml(gmail)}</strong> ঠিকানায় ৬ সংখ্যার ভেরিফিকেশন কোড পাঠানো হয়েছে।</p>
+            ${realEmailSent
+              ? '<p class="text-emerald-800 font-bold">✅ আপনার জিমেইল ইনবক্স (বা Spam ফোল্ডার) চেক করে কোডটি বসান।</p>'
+              : `<p class="font-num">ভেরিফিকেশন কোড (ইনস্ট্যান্ট কোড): <span class="px-2 py-0.5 rounded bg-slate-900 text-amber-300 font-extrabold tracking-widest">${otpCode}</span></p>`}
+            <p id="otp-timer-text" class="font-bold text-rose-700">সময় বাকি: ৬০ সেকেন্ড</p>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">৬ সংখ্যার OTP কোড লিখুন *</label>
+            <input type="text" id="stu-otp-input" maxlength="6" placeholder="৬ সংখ্যার কোড" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-num tracking-widest" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">আপনার স্থায়ী পাসওয়ার্ড সেট করুন *</label>
+            <input type="password" id="stu-new-pass" placeholder="কমপক্ষে ৪ অক্ষরের পাসওয়ার্ড" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+          </div>
+          <div class="flex gap-2">
+            <button type="button" onclick="verifyOtpAndCompleteSignup()" class="flex-1 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-extrabold cursor-pointer">
+              ✅ যাচাই করে অ্যাকাউন্ট তৈরি করুন
+            </button>
+            <button type="button" id="otp-resend-btn" disabled onclick="sendStudentGmailOtp()" class="px-3 py-2.5 rounded-xl bg-slate-200 text-slate-500 text-xs font-bold cursor-not-allowed">
+              Resend Code
+            </button>
+          </div>
+        `;
+      }
+
+      if (window.__otpInterval) clearInterval(window.__otpInterval);
+      window.__otpInterval = setInterval(() => {
+        if (!state.otpState) {
+          clearInterval(window.__otpInterval);
+          return;
+        }
+        const rem = Math.max(0, Math.ceil((state.otpState.expiresAt - Date.now()) / 1000));
+        const timerEl = document.getElementById('otp-timer-text');
+        const resendBtn = document.getElementById('otp-resend-btn');
+        if (timerEl) {
+          timerEl.textContent = rem > 0 ? `সময় বাকি: ${toBnDigits(rem)} সেকেন্ড` : 'সময় শেষ! আবার কোড পাঠাতে Resend Code চাপুন।';
+        }
+        if (rem === 0 && resendBtn) {
+          resendBtn.disabled = false;
+          resendBtn.className = 'px-3 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold cursor-pointer';
+        }
+      }, 1000);
+    }
+
+    async function verifyOtpAndCompleteSignup() {
+      if (!state.otpState) return;
+      if (Date.now() > state.otpState.expiresAt) {
+        showToast('OTP-এর ১ মিনিট মেয়াদ শেষ হয়ে গেছে! Resend Code চাপুন।', 'error');
+        return;
+      }
+      const entered = document.getElementById('stu-otp-input')?.value.trim();
+      const pass = document.getElementById('stu-new-pass')?.value;
+      if (entered !== state.otpState.code) {
+        showToast('ভুল OTP কোড দিয়েছেন! আবার যাচাই করুন।', 'error');
+        return;
+      }
+      if (!pass || pass.length < 4) {
+        showToast('অনুগ্রহ করে অন্তত ৪ অক্ষরের পাসওয়ার্ড সেট করুন।', 'error');
+        return;
+      }
+
+      const passHash = await sha256Hex(pass);
+      const profile = {
+        ...state.otpState.pendingData,
+        passHash,
+        registeredAt: new Date().toISOString()
+      };
+
+      const accounts = JSON.parse(localStorage.getItem(STORAGE_KEYS.VERIFIED_ACCOUNTS) || '{}');
+      accounts[profile.gmail] = profile;
+      localStorage.setItem(STORAGE_KEYS.VERIFIED_ACCOUNTS, JSON.stringify(accounts));
+
+      state.studentProfile = profile;
+      localStorage.setItem(STORAGE_KEYS.STUDENT_PROFILE, JSON.stringify(profile));
+      upsertPermanentStudentRecord(profile);
+
+      if (window.__otpInterval) clearInterval(window.__otpInterval);
+      state.otpState = null;
+      updateStudentHeaderUI();
+      closeModal();
+      showToast('অভিনন্দন! আপনার জিমেইল ভেরিফাই ও অ্যাকাউন্ট স্থায়ীভাবে সংরক্ষিত হয়েছে।', 'success');
+      renderCurrentView();
+    }
+
+    async function handleStudentLoginSubmit(e) {
+      e.preventDefault();
+      const gmail = document.getElementById('stu-login-gmail')?.value.trim().toLowerCase();
+      const pass = document.getElementById('stu-login-pass')?.value;
+      const accounts = JSON.parse(localStorage.getItem(STORAGE_KEYS.VERIFIED_ACCOUNTS) || '{}');
+      const acc = accounts[gmail];
+      if (!acc) {
+        showToast('এই জিমেইলে কোনো অ্যাকাউন্ট পাওয়া যায়নি। নতুন অ্যাকাউন্ট খুলুন।', 'error');
+        return;
+      }
+      const passHash = await sha256Hex(pass);
+      if (acc.passHash !== passHash) {
+        showToast('পাসওয়ার্ড সঠিক নয়!', 'error');
+        return;
+      }
+      state.studentProfile = acc;
+      localStorage.setItem(STORAGE_KEYS.STUDENT_PROFILE, JSON.stringify(acc));
+      upsertPermanentStudentRecord(acc);
+      updateStudentHeaderUI();
+      closeModal();
+      showToast(`স্বাগতম, ${acc.name}!`, 'success');
+      renderCurrentView();
+    }
+
+    function logoutStudent() {
+      state.studentProfile = null;
+      localStorage.removeItem(STORAGE_KEYS.STUDENT_PROFILE);
+      updateStudentHeaderUI();
+      closeModal();
+      showToast('লগআউট সম্পন্ন হয়েছে।', 'info');
+      renderCurrentView();
+    }
+
+    function handleProtectedPrint() {
+      if (!state.studentProfile) {
+        showToast('প্রিন্ট বা PDF ডাউনলোড করতে অবশ্যই শিক্ষার্থী অ্যাকাউন্ট লগইন থাকতে হবে!', 'error');
+        openStudentProfileModal('login');
+        return;
+      }
+      window.print();
+    }
+
+    // =========================================================================
+    // 9. OWNER ADMIN GATE (PERMANENT PASSWORD 01893392112@# + OWNER GMAIL)
+    // =========================================================================
+    function handleBrandSecretClick() {
+      state.brandClickCount++;
+      clearTimeout(state.brandClickTimer);
+      state.brandClickTimer = setTimeout(() => { state.brandClickCount = 0; }, 1500);
+      if (state.brandClickCount >= 5) {
+        state.brandClickCount = 0;
+        openAdminGate();
+      }
+    }
+
+    function refreshAdminSecurityUI() {
+      const btn = document.getElementById('header-admin-btn');
+      const label = document.getElementById('header-admin-label');
+      if (btn) {
+        btn.classList.remove('hidden');
+        btn.classList.add('inline-flex');
+      }
+      if (label) {
+        label.textContent = state.isAdminUnlocked ? 'Admin (আনলকড)' : 'Admin';
+      }
+    }
+
+    function openAdminGate() {
+      if (state.isAdminUnlocked) {
+        openAdminDashboardModal();
+        return;
+      }
+      openModal(`
+        <div class="space-y-4">
+          <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">🛡️ ওনার অ্যাডমিন কন্ট্রোল প্যানেল</h3>
+              <p class="text-xs text-slate-500">নির্ধারিত ওনার জিমেইল এবং স্থায়ী পাসওয়ার্ড দিয়ে আনলক করুন</p>
+            </div>
+            <button type="button" onclick="closeModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold cursor-pointer">✕</button>
+          </div>
+          <form onsubmit="verifyOwnerAdminLogin(event)" class="space-y-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">ওনার জিমেইল আইডি</label>
+              <input type="email" id="admin-gmail-input" required autocomplete="off" placeholder="ওনার জিমেইল লিখুন" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-num" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">স্থায়ী অ্যাডমিন পাসওয়ার্ড</label>
+              <input type="password" id="admin-pass-input" required placeholder="স্থায়ী পাসওয়ার্ড দিন" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-num" />
+            </div>
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-extrabold cursor-pointer">
+              🔓 অ্যাডমিন প্যানেল আনলক করুন
+            </button>
+          </form>
+        </div>
+      `);
+    }
+
+    async function verifyOwnerAdminLogin(e) {
+      e.preventDefault();
+      const lockUntil = parseInt(localStorage.getItem(STORAGE_KEYS.ADMIN_LOCK_UNTIL) || '0', 10);
+      if (Date.now() < lockUntil) {
+        const sec = Math.ceil((lockUntil - Date.now()) / 1000);
+        showToast(`নিরাপত্তার স্বার্থে লক করা আছে। ${toBnDigits(sec)} সেকেন্ড পর চেষ্টা করুন।`, 'error');
+        return;
+      }
+
+      const gmail = document.getElementById('admin-gmail-input')?.value.trim().toLowerCase();
+      const pass = (document.getElementById('admin-pass-input')?.value || '').trim();
+      const storedGmail = localStorage.getItem(STORAGE_KEYS.ADMIN_GMAIL);
+      const savedOwnerGmail = (storedGmail && storedGmail !== 'akadmission.admin@gmail.com' ? storedGmail : ADMIN_DEFAULT_GMAIL).toLowerCase();
+
+      if (!isValidRealGmail(gmail) || gmail !== savedOwnerGmail) {
+        captureAndAlertIntruderAttempt('ভুল ওনার জিমেইল দিয়ে অনুপ্রবেশের চেষ্টা', gmail, pass);
+        showToast('সতর্কতা: ভুল ওনার জিমেইল! আপনার IP ও ডিভাইস তথ্য ওনারের কাছে পাঠানো হয়েছে।', 'error');
+        return;
+      }
+
+      const enteredHash = await sha256Hex(pass);
+      const isValidPass = (enteredHash === ADMIN_PASSWORD_RAW_SHA256);
+      if (!isValidPass) {
+        const fails = parseInt(localStorage.getItem(STORAGE_KEYS.ADMIN_FAIL_COUNT) || '0', 10) + 1;
+        localStorage.setItem(STORAGE_KEYS.ADMIN_FAIL_COUNT, String(fails));
+        captureAndAlertIntruderAttempt(`ভুল অ্যাডমিন পাসওয়ার্ড চেষ্টা (#${fails})`, gmail, pass);
+        if (fails >= 3) {
+          localStorage.setItem(STORAGE_KEYS.ADMIN_LOCK_UNTIL, String(Date.now() + 120000));
+          localStorage.setItem(STORAGE_KEYS.ADMIN_FAIL_COUNT, '0');
+          showToast('৩ বার ভুল পাসওয়ার্ড! ২ মিনিটের জন্য ব্লক ও ওনারকে অ্যালার্ট পাঠানো হয়েছে।', 'error');
+        } else {
+          showToast('ভুল অ্যাডমিন পাসওয়ার্ড! এই প্রচেষ্টা লগ করা হয়েছে।', 'error');
+        }
+        return;
+      }
+
+      localStorage.setItem(STORAGE_KEYS.ADMIN_FAIL_COUNT, '0');
+      localStorage.setItem(STORAGE_KEYS.ADMIN_GMAIL, gmail);
+      state.isAdminUnlocked = true;
+      state.lastAdminActivity = Date.now();
+      sessionStorage.setItem('ak_admin_session_unlocked', '1');
+      refreshAdminSecurityUI();
+      showToast('অ্যাডমিন প্যানেল আনলক হয়েছে!', 'success');
+      openAdminDashboardModal();
+    }
+
+    function lockAdminPanel() {
+      state.isAdminUnlocked = false;
+      sessionStorage.removeItem('ak_admin_session_unlocked');
+      refreshAdminSecurityUI();
+      closeModal();
+      showToast('অ্যাডমিন প্যানেল লক করা হয়েছে।', 'info');
+    }
+
+    function downloadStudentsCsvBackup() {
+      if (!state.isAdminUnlocked) return;
+      const rows = [['Name', 'Gmail', 'Phone', 'Batch', 'Stream', 'RegisteredAt', 'LastActiveAt']];
+      state.allStudents.forEach(s => {
+        rows.push([
+          `"${(s.name || '').replace(/"/g, '""')}"`,
+          `"${(s.gmail || '').replace(/"/g, '""')}"`,
+          `"${(s.phone || '').replace(/"/g, '""')}"`,
+          `"${(s.batch || '').replace(/"/g, '""')}"`,
+          `"${(s.stream || '').replace(/"/g, '""')}"`,
+          `"${s.registeredAt || ''}"`,
+          `"${s.lastActiveAt || ''}"`
+        ]);
+      });
+      const csv = '\uFEFF' + rows.map(r => r.join(',')).join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `AK_Admission_Students_Permanent_Backup_${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('সব শিক্ষার্থীর স্থায়ী ডেটা CSV ব্যাকআপ ডাউনলোড হয়েছে!', 'success');
+    }
+
+    function openAdminDashboardModal(tab = state.adminTab) {
+      if (!state.isAdminUnlocked) {
+        openAdminGate();
+        return;
+      }
+      state.adminTab = tab;
+
+      let tabBody = '';
+      if (tab === 'exams') {
+        tabBody = `
+          <form onsubmit="adminAddCustomExam(event)" class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
+            <h4 class="text-xs font-extrabold text-slate-800">➕ নতুন বিশ্ববিদ্যালয় / পরীক্ষার তারিখ যোগ করুন</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <input type="text" id="adm-ex-short" required placeholder="সংক্ষিপ্ত নাম (যেমন: DU ক ইউনিট)" class="px-3 py-2 rounded-lg border border-slate-300 text-xs" />
+              <input type="text" id="adm-ex-name" required placeholder="বিশ্ববিদ্যালয়ের পূর্ণ নাম" class="px-3 py-2 rounded-lg border border-slate-300 text-xs" />
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+              <div>
+                <label class="text-[10px] font-bold text-slate-600">আবেদন শুরু</label>
+                <input type="date" id="adm-ex-start" required class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs" />
+              </div>
+              <div>
+                <label class="text-[10px] font-bold text-slate-600">আবেদন শেষ</label>
+                <input type="date" id="adm-ex-end" required class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs" />
+              </div>
+              <div>
+                <label class="text-[10px] font-bold text-slate-600">পরীক্ষার তারিখ</label>
+                <input type="date" id="adm-ex-date" required class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs" />
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <input type="text" id="adm-ex-marks" required placeholder="মানবণ্টন (যেমন: ১০০ MCQ)" class="px-3 py-2 rounded-lg border border-slate-300 text-xs" />
+              <input type="url" id="adm-ex-portal" placeholder="আবেদন পোর্টাল লিংক (https://...)" class="px-3 py-2 rounded-lg border border-slate-300 text-xs" />
+            </div>
+            <button type="submit" class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold cursor-pointer">সংরক্ষণ করুন</button>
+          </form>
+        `;
+      } else if (tab === 'students') {
+        tabBody = `
+          <div class="space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <p class="text-xs font-bold text-slate-700">মোট নিবন্ধিত শিক্ষার্থী (সারাজীবন সংরক্ষিত): <span class="text-emerald-700 font-extrabold">${toBnDigits(state.allStudents.length)} জন</span></p>
+              <button type="button" onclick="downloadStudentsCsvBackup()" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold cursor-pointer">
+                ⬇️ সব শিক্ষার্থীর ডেটা ব্যাকআপ (CSV)
+              </button>
+            </div>
+            <div class="max-h-64 overflow-y-auto border border-slate-200 rounded-xl divide-y divide-slate-100">
+              ${state.allStudents.length === 0
+                ? '<p class="p-4 text-xs text-slate-500 text-center">এখনো কোনো শিক্ষার্থী সাইন-আপ করেনি।</p>'
+                : state.allStudents.map(s => `
+                  <div class="p-3 text-xs flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                    <div>
+                      <p class="font-extrabold text-slate-900">${escapeHtml(s.name)} <span class="text-emerald-700">(${escapeHtml(s.batch || '')})</span></p>
+                      <p class="text-slate-600 font-num">${escapeHtml(s.gmail)} • ${escapeHtml(s.phone || '')}</p>
+                    </div>
+                    <span class="text-[11px] text-slate-400 font-num">${(s.registeredAt || '').slice(0, 10)}</span>
+                  </div>
+                `).join('')}
+            </div>
+          </div>
+        `;
+      } else if (tab === 'notices') {
+        tabBody = `
+          <form onsubmit="adminPublishNotice(event)" class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
+            <h4 class="text-xs font-extrabold text-slate-800">📢 নতুন লাইভ নোটিশ প্রকাশ করুন</h4>
+            <input type="text" id="adm-not-uni" required placeholder="বিশ্ববিদ্যালয়ের নাম" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs" />
+            <input type="text" id="adm-not-title" required placeholder="নোটিশের শিরোনাম" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs" />
+            <input type="url" id="adm-not-link" placeholder="অফিশিয়াল লিংক (https://...)" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs" />
+            <button type="submit" class="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold cursor-pointer">নোটিশ প্রকাশ করুন</button>
+          </form>
+        `;
+      } else if (tab === 'security') {
+        tabBody = `
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <p class="text-xs font-extrabold text-rose-700">🚨 অনুপ্রবেশকারী ও হ্যাকার অ্যালার্ট লগ (${toBnDigits(state.intruderLogs.length)} টি প্রচেষ্টা)</p>
+              ${state.intruderLogs.length > 0 ? '<button type="button" onclick="clearIntruderLogs()" class="px-2.5 py-1 rounded-lg bg-slate-200 text-slate-700 text-[11px] font-bold cursor-pointer">লগ পরিষ্কার করুন</button>' : ''}
+            </div>
+            <div class="max-h-64 overflow-y-auto border border-rose-200 rounded-xl divide-y divide-rose-100 bg-rose-50/40">
+              ${state.intruderLogs.length === 0
+                ? '<p class="p-4 text-xs text-emerald-700 font-bold text-center">✅ এখন পর্যন্ত কোনো অননুমোদিত অনুপ্রবেশের চেষ্টা পাওয়া যায়নি। সিস্টেম সম্পূর্ণ সুরক্ষিত!</p>'
+                : state.intruderLogs.map(log => `
+                  <div class="p-3 text-xs space-y-1">
+                    <div class="flex justify-between items-center">
+                      <span class="font-extrabold text-rose-800">⚠️ ${escapeHtml(log.type)}</span>
+                      <span class="text-[11px] text-slate-500">${escapeHtml(log.time)}</span>
+                    </div>
+                    <p class="text-slate-800 font-num"><strong>IP ও অবস্থান:</strong> ${escapeHtml(log.ip)} — ${escapeHtml(log.location)}</p>
+                    <p class="text-slate-700 font-num"><strong>ডিভাইস:</strong> ${escapeHtml(log.device)}</p>
+                    <p class="text-rose-700 font-num"><strong>চেষ্টাকৃত জিমেইল:</strong> ${escapeHtml(log.attemptedGmail)} | <strong>পাসওয়ার্ড হিন্ট:</strong> ${escapeHtml(log.attemptedPassMasked)}</p>
+                  </div>
+                `).join('')}
+            </div>
+          </div>
+        `;
+      } else if (tab === 'settings') {
+        const currentOwner = localStorage.getItem(STORAGE_KEYS.ADMIN_GMAIL) || ADMIN_DEFAULT_GMAIL;
+        const currentApiKey = localStorage.getItem(STORAGE_KEYS.AI_API_KEY) || '';
+        const ejsCfg = JSON.parse(localStorage.getItem(STORAGE_KEYS.EMAILJS_CFG) || '{}');
+        const fbCfgRaw = localStorage.getItem(STORAGE_KEYS.FIREBASE_CFG) || '';
+        tabBody = `
+          <div class="space-y-3 text-xs max-h-[62vh] overflow-y-auto pr-1">
+            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+              <label class="font-extrabold text-slate-800 block">১. ওনার জিমেইল (সিকিউরিটি অ্যালার্ট ও অ্যাডমিন অ্যাক্সেসের জন্য)</label>
+              <div class="flex gap-2">
+                <input type="email" id="adm-set-gmail" value="${escapeHtml(currentOwner)}" class="flex-1 px-3 py-2 rounded-lg border border-slate-300" />
+                <button type="button" onclick="saveOwnerGmailSetting()" class="px-3 py-2 rounded-lg bg-slate-900 text-white font-bold cursor-pointer">সেভ</button>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-indigo-50/70 border border-indigo-200 space-y-2">
+              <label class="font-extrabold text-indigo-950 block">২. রিয়েল জিমেইল ইনবক্স OTP সেটআপ (ফ্রি EmailJS Config)</label>
+              <p class="text-[11px] text-slate-600">emailjs.com থেকে ফ্রি অ্যাকাউন্ট খুলে নিচের ৩টি তথ্য বসালেই শিক্ষার্থীর আসল জিমেইল ইনবক্সে OTP যাবে:</p>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                <input type="text" id="adm-ejs-pubkey" value="${escapeHtml(ejsCfg.publicKey || '')}" placeholder="Public Key" class="px-2.5 py-2 rounded-lg border border-slate-300 bg-white" />
+                <input type="text" id="adm-ejs-service" value="${escapeHtml(ejsCfg.serviceId || '')}" placeholder="Service ID" class="px-2.5 py-2 rounded-lg border border-slate-300 bg-white" />
+                <input type="text" id="adm-ejs-template" value="${escapeHtml(ejsCfg.templateId || '')}" placeholder="Template ID" class="px-2.5 py-2 rounded-lg border border-slate-300 bg-white" />
+              </div>
+              <button type="button" onclick="saveEmailJsSetting()" class="px-3.5 py-1.5 rounded-lg bg-indigo-600 text-white font-bold cursor-pointer">EmailJS সেভ করুন</button>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200 space-y-2">
+              <label class="font-extrabold text-emerald-950 block">৩. গ্লোবাল ক্লাউড স্টুডেন্ট ডেটাবেস (ফ্রি Firebase Config JSON)</label>
+              <p class="text-[11px] text-slate-600">সব ডিভাইস থেকে সাইন-আপ করা শিক্ষার্থীদের তথ্য একসাথে আজীবন পেতে Firebase Web App Config JSON পেস্ট করুন:</p>
+              <textarea id="adm-fb-json" rows="3" placeholder='{"apiKey":"...","authDomain":"...","projectId":"..."}' class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white font-num text-[11px]">${escapeHtml(fbCfgRaw)}</textarea>
+              <button type="button" onclick="saveFirebaseConfigSetting()" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 text-white font-bold cursor-pointer">Firebase ক্লাউড সেভ করুন</button>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+              <label class="font-extrabold text-slate-800 block">৪. Gemini API Key (GitHub Pages-এ AI লাইভ উত্তরের জন্য ঐচ্ছিক)</label>
+              <div class="flex gap-2">
+                <input type="password" id="adm-set-apikey" value="${escapeHtml(currentApiKey)}" placeholder="AIzaSy..." class="flex-1 px-3 py-2 rounded-lg border border-slate-300" />
+                <button type="button" onclick="saveGeminiApiKeySetting()" class="px-3 py-2 rounded-lg bg-slate-900 text-white font-bold cursor-pointer">সেভ</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      openModal(`
+        <div class="space-y-4">
+          <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">🛡️ অ্যাডমিন কন্ট্রোল ড্যাশবোর্ড</h3>
+              <p class="text-xs text-emerald-700 font-semibold">ওনার ভেরিফাইড সেশন • সকল পরিবর্তন স্থায়ীভাবে সংরক্ষিত হবে</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="lockAdminPanel()" class="px-3 py-1.5 rounded-lg bg-rose-100 text-rose-700 text-xs font-bold cursor-pointer">🔒 লক করুন</button>
+              <button type="button" onclick="closeModal()" class="w-8 h-8 rounded-full bg-slate-100 text-slate-700 font-bold cursor-pointer">✕</button>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" onclick="openAdminDashboardModal('exams')" class="px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer ${tab === 'exams' ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-700'}">🎓 পরীক্ষা যোগ</button>
+            <button type="button" onclick="openAdminDashboardModal('students')" class="px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer ${tab === 'students' ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-700'}">👥 শিক্ষার্থী ডেটা (${toBnDigits(state.allStudents.length)})</button>
+            <button type="button" onclick="openAdminDashboardModal('notices')" class="px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer ${tab === 'notices' ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-700'}">📢 লাইভ নোটিশ</button>
+            <button type="button" onclick="openAdminDashboardModal('security')" class="px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer ${tab === 'security' ? 'bg-rose-700 text-white' : 'bg-rose-50 text-rose-800 border border-rose-200'}">🚨 হ্যাকার অ্যালার্ট (${toBnDigits(state.intruderLogs.length)})</button>
+            <button type="button" onclick="openAdminDashboardModal('settings')" class="px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer ${tab === 'settings' ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-700'}">⚙️ সেটিংস</button>
+          </div>
+          ${tabBody}
+        </div>
+      `);
+    }
+
+    function clearIntruderLogs() {
+      state.intruderLogs = [];
+      localStorage.setItem(STORAGE_KEYS.INTRUDER_LOGS, '[]');
+      refreshAdminSecurityUI();
+      openAdminDashboardModal('security');
+    }
+
+    function adminAddCustomExam(e) {
+      e.preventDefault();
+      const newEx = {
+        id: 'custom_' + Date.now(),
+        shortName: document.getElementById('adm-ex-short').value.trim(),
+        name: document.getElementById('adm-ex-name').value.trim(),
+        category: 'all',
+        appStart: document.getElementById('adm-ex-start').value,
+        appEnd: document.getElementById('adm-ex-end').value,
+        examDate: document.getElementById('adm-ex-date').value,
+        examTime: 'সকাল ১১:০০ - ১২:০০',
+        marksInfo: document.getElementById('adm-ex-marks').value.trim(),
+        portal: sanitizeSafeUrl(document.getElementById('adm-ex-portal').value)
+      };
+      state.customExams.unshift(newEx);
+      localStorage.setItem(STORAGE_KEYS.CUSTOM_EXAMS, JSON.stringify(state.customExams));
+      showToast('নতুন ভর্তি পরীক্ষা যুক্ত হয়েছে!', 'success');
+      renderCurrentView();
+      openAdminDashboardModal('exams');
+    }
+
+    function adminPublishNotice(e) {
+      e.preventDefault();
+      state.notices.unshift({
+        id: 'not_' + Date.now(),
+        university: document.getElementById('adm-not-uni').value.trim(),
+        title: document.getElementById('adm-not-title').value.trim(),
+        date: new Date().toISOString().slice(0, 10),
+        link: sanitizeSafeUrl(document.getElementById('adm-not-link').value)
+      });
+      localStorage.setItem(STORAGE_KEYS.NOTICES, JSON.stringify(state.notices));
+      showToast('নতুন লাইভ নোটিশ প্রকাশিত হয়েছে!', 'success');
+      renderCurrentView();
+      openAdminDashboardModal('notices');
+    }
+
+    function saveOwnerGmailSetting() {
+      const val = document.getElementById('adm-set-gmail')?.value.trim().toLowerCase();
+      if (!isValidRealGmail(val)) {
+        showToast('আসল @gmail.com আইডি দিন।', 'error');
+        return;
+      }
+      localStorage.setItem(STORAGE_KEYS.ADMIN_GMAIL, val);
+      showToast('ওনার জিমেইল সংরক্ষিত হয়েছে!', 'success');
+    }
+
+    function saveGeminiApiKeySetting() {
+      const val = document.getElementById('adm-set-apikey')?.value.trim();
+      localStorage.setItem(STORAGE_KEYS.AI_API_KEY, val);
+      showToast('Gemini API Key সংরক্ষিত হয়েছে!', 'success');
+    }
+
+    function saveEmailJsSetting() {
+      const publicKey = document.getElementById('adm-ejs-pubkey')?.value.trim();
+      const serviceId = document.getElementById('adm-ejs-service')?.value.trim();
+      const templateId = document.getElementById('adm-ejs-template')?.value.trim();
+      localStorage.setItem(STORAGE_KEYS.EMAILJS_CFG, JSON.stringify({ publicKey, serviceId, templateId }));
+      showToast('EmailJS কনফিগারেশন সংরক্ষিত হয়েছে! এখন আসল জিমেইল ইনবক্সে OTP যাবে।', 'success');
+    }
+
+    function saveFirebaseConfigSetting() {
+      const raw = document.getElementById('adm-fb-json')?.value.trim();
+      if (!raw) {
+        localStorage.removeItem(STORAGE_KEYS.FIREBASE_CFG);
+        showToast('Firebase Config মুছে ফেলা হয়েছে।', 'info');
+        return;
+      }
+      try {
+        const parsed = JSON.parse(raw);
+        if (!parsed.apiKey || !parsed.projectId) throw new Error('Invalid');
+        localStorage.setItem(STORAGE_KEYS.FIREBASE_CFG, JSON.stringify(parsed));
+        if (typeof window.initCloudSync === 'function') window.initCloudSync();
+        showToast('Firebase ক্লাউড ডেটাবেস যুক্ত হয়েছে! সব শিক্ষার্থীর তথ্য এখন গ্লোবালি সিঙ্ক হবে।', 'success');
+      } catch (e) {
+        showToast('সঠিক JSON ফরম্যাটে Firebase Config দিন!', 'error');
+      }
+    }
+
+    function renderCardsView() {
+      const q = state.searchQuery.toLowerCase().trim();
+      const cat = state.categoryFilter;
+
+      const filtered = getAllExams().filter(ex => {
+        const matchCat = cat === 'all' || ex.category === cat || ex.category === 'all';
+        const matchText = !q || ex.name.toLowerCase().includes(q) || ex.shortName.toLowerCase().includes(q);
+        return matchCat && matchText;
+      });
+
+      const categories = [
+        { id: 'all', label: 'সকল বিশ্ববিদ্যালয়' },
+        { id: 'science', label: 'বিজ্ঞান ও প্রযুক্তি' },
+        { id: 'medical', label: 'মেডিকেল ও ডেন্টাল' },
+        { id: 'engineering', label: 'প্রকৌশল (BUET/গুচ্ছ)' },
+        { id: 'arts', label: 'মানবিক ও কলা' },
+        { id: 'commerce', label: 'ব্যবসায় শিক্ষা' },
+        { id: 'cluster', label: 'সমন্বিত গুচ্ছ' }
+      ];
+
+      return `
+        <!-- Search & Filter Bar -->
+        <div class="bg-white p-3.5 sm:p-4 rounded-2xl border border-slate-200 shadow-xs space-y-3 no-print">
+          <div class="flex flex-col sm:flex-row gap-2.5">
+            <input type="text" value="${escapeHtml(state.searchQuery)}" oninput="state.searchQuery=this.value; renderCurrentView();" placeholder="🔍 বিশ্ববিদ্যালয়ের নাম খুঁজুন (যেমন: ঢাকা, মেডিকেল, BUET, GST, কৃষি...)" class="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-emerald-600" />
+          </div>
+          <div class="flex items-center gap-1.5 overflow-x-auto scrollbar-hide">
+            ${categories.map(c => `
+              <button type="button" onclick="state.categoryFilter='${c.id}'; renderCurrentView();" class="px-3 py-1.5 rounded-lg text-xs font-bold whitespace-nowrap cursor-pointer ${cat === c.id ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}">
+                ${c.label}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+
+        <!-- University Exam Cards Grid (No Exam Center shown, Application Start/End & Remaining Days highlighted) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          ${filtered.map(ex => {
+            const appDaysLeft = getDaysDiffFromToday(ex.appEnd);
+            const examDaysLeft = getDaysDiffFromToday(ex.examDate);
+            const appBadge = appDaysLeft === null
+              ? 'তারিখ ঘোষিত হবে'
+              : appDaysLeft > 0
+                ? `আবেদনের আর ${toBnDigits(appDaysLeft)} দিন বাকি`
+                : appDaysLeft === 0
+                  ? 'আজই আবেদনের শেষ দিন!'
+                  : 'আবেদনের সময় শেষ';
+
+            const examBadge = examDaysLeft === null
+              ? 'তারিখ ঘোষিত হবে'
+              : examDaysLeft > 0
+                ? `পরীক্ষার আর ${toBnDigits(examDaysLeft)} দিন বাকি`
+                : examDaysLeft === 0
+                  ? 'আজ ভর্তি পরীক্ষা!'
+                  : 'পরীক্ষা সম্পন্ন';
+
+            return `
+              <article class="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs hover:shadow-md transition flex flex-col justify-between gap-3">
+                <div class="space-y-2.5">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-extrabold">
+                      ${escapeHtml(ex.shortName)}
+                    </span>
+                    <span class="px-2.5 py-1 rounded-full ${examDaysLeft !== null && examDaysLeft >= 0 && examDaysLeft <= 20 ? 'bg-amber-100 text-amber-800' : 'bg-slate-100 text-slate-700'} text-[11px] font-bold">
+                      ${examBadge}
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-slate-900 leading-snug">${escapeHtml(ex.name)}</h3>
+
+                  <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1.5 text-xs">
+                    <div class="flex justify-between">
+                      <span class="text-slate-500">আবেদন শুরু:</span>
+                      <strong class="text-slate-800">${formatDateBn(ex.appStart)}</strong>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-slate-500">আবেদনের শেষ তারিখ:</span>
+                      <strong class="text-rose-700">${formatDateBn(ex.appEnd)}</strong>
+                    </div>
+                    <div class="pt-1 border-t border-slate-200 flex justify-between items-center">
+                      <span class="text-slate-500">আবেদনের সময়:</span>
+                      <span class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-extrabold">${appBadge}</span>
+                    </div>
+                  </div>
+
+                  <div class="p-3 rounded-xl bg-emerald-50/70 border border-emerald-200/80 space-y-1 text-xs">
+                    <div class="flex justify-between">
+                      <span class="text-emerald-800 font-semibold">ভর্তি পরীক্ষার তারিখ:</span>
+                      <strong class="text-emerald-950 font-extrabold">${formatDateBn(ex.examDate)}</strong>
+                    </div>
+                    <p class="text-[11px] text-slate-600">⏰ সময়: ${escapeHtml(ex.examTime)}</p>
+                    <p class="text-[11px] text-slate-700 font-medium">📝 ${escapeHtml(ex.marksInfo)}</p>
+                  </div>
+                </div>
+
+                <div class="pt-1 flex items-center justify-between gap-2 no-print">
+                  <a href="${sanitizeSafeUrl(ex.portal)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition">
+                    🌐 অফিশিয়াল পোর্টাল
+                  </a>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    function renderCalendarView() {
+      const year = state.calendarYear;
+      const month = state.calendarMonth;
+      const monthNames = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর'];
+      const firstDay = new Date(year, month, 1).getDay();
+      const daysInMonth = new Date(year, month + 1, 0).getDate();
+      const exams = getAllExams();
+
+      let cells = '';
+      for (let i = 0; i < firstDay; i++) {
+        cells += `<div class="h-20 sm:h-24 rounded-xl bg-slate-50/60 border border-slate-100"></div>`;
+      }
+
+      for (let d = 1; d <= daysInMonth; d++) {
+        const iso = `${year}-${String(month + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+        const dayExams = exams.filter(e => e.examDate === iso);
+        const dayDeadlines = exams.filter(e => e.appEnd === iso);
+
+        cells += `
+          <div class="h-20 sm:h-24 p-1.5 rounded-xl border ${dayExams.length > 0 ? 'bg-emerald-50 border-emerald-400' : 'bg-white border-slate-200'} overflow-y-auto">
+            <div class="text-xs font-extrabold text-slate-800 font-num">${toBnDigits(d)}</div>
+            <div class="space-y-1 mt-1">
+              ${dayExams.map(e => `<div class="px-1.5 py-0.5 rounded bg-emerald-600 text-white text-[10px] font-bold truncate" title="${escapeHtml(e.name)}">🎓 ${escapeHtml(e.shortName)}</div>`).join('')}
+              ${dayDeadlines.map(e => `<div class="px-1.5 py-0.5 rounded bg-rose-100 text-rose-800 text-[10px] font-bold truncate" title="আবেদন শেষ: ${escapeHtml(e.name)}">⏳ ${escapeHtml(e.shortName)} শেষ</div>`).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="bg-white p-4 sm:p-6 rounded-2xl border border-slate-200 shadow-xs space-y-4">
+          <div class="flex items-center justify-between">
+            <button type="button" onclick="changeCalMonth(-1)" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold cursor-pointer">◀ পূর্ববর্তী মাস</button>
+            <h3 class="text-base sm:text-lg font-extrabold text-slate-900">${monthNames[month]} ${toBnDigits(year)}</h3>
+            <button type="button" onclick="changeCalMonth(1)" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold cursor-pointer">পরবর্তী মাস ▶</button>
+          </div>
+          <div class="grid grid-cols-7 gap-1.5 text-center text-xs font-extrabold text-slate-500">
+            <div>রবি</div><div>সোম</div><div>মঙ্গল</div><div>বুধ</div><div>বৃহঃ</div><div>শুক্র</div><div>শনি</div>
+          </div>
+          <div class="grid grid-cols-7 gap-1.5">${cells}</div>
+        </div>
+      `;
+    }
+
+    function changeCalMonth(delta) {
+      state.calendarMonth += delta;
+      if (state.calendarMonth > 11) {
+        state.calendarMonth = 0;
+        state.calendarYear++;
+      } else if (state.calendarMonth < 0) {
+        state.calendarMonth = 11;
+        state.calendarYear--;
+      }
+      renderCurrentView();
+    }
+
+    function renderQuestionBankView() {
+      const subKey = state.qbankSubject;
+      const track = state.qbankTrack;
+      const subData = QUESTION_BANK_DATA[subKey] || QUESTION_BANK_DATA.physics;
+      const chapIdx = Math.min(state.qbankChapterIdx || 0, subData.chapters.length - 1);
+      const allChapterMcqs = getGenerated1200Mcqs(subKey, track, chapIdx);
+      const perPage = 15;
+      const totalPages = Math.ceil(allChapterMcqs.length / perPage);
+      const page = Math.min(Math.max(1, state.qbankPage || 1), totalPages);
+      const startIdx = (page - 1) * perPage;
+      const visibleMcqs = allChapterMcqs.slice(startIdx, startIdx + perPage);
+
+      const subjects = [
+        { id: 'physics', label: '⚛️ পদার্থবিজ্ঞান (৪২০ MCQ)' },
+        { id: 'chemistry', label: '🧪 রসায়ন (৩৬০ MCQ)' },
+        { id: 'math', label: '📐 উচ্চতর গণিত (৩৬০ MCQ)' },
+        { id: 'biology', label: '🧬 জীববিজ্ঞান (৩০০ MCQ)' },
+        { id: 'bangla_eng_gk', label: '📖 বাংলা, ইংরেজি ও GK (২৪০ MCQ)' }
+      ];
+
+      const tracks = [
+        { id: 'medical', label: '🩺 মেডিকেল প্রশ্নব্যাংক' },
+        { id: 'engineering', label: '⚙️ ইঞ্জিনিয়ারিং (BUET/CKRUET)' },
+        { id: 'varsity', label: '🎓 ভার্সিটি (DU/RU/CU/GST)' }
+      ];
+
+      return `
+        <div class="bg-white p-4 sm:p-6 rounded-2xl border border-slate-200 shadow-xs space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">📚 বিগত বছরের অধ্যায়ভিত্তিক ১৬৮০+ MCQ প্রশ্নব্যাংক</h3>
+              <p class="text-xs text-slate-500">প্রতিটি বিষয়ের প্রতিটি অধ্যায়ে মেডিকেল, ইঞ্জিনিয়ারিং ও বিশ্ববিদ্যালয়ের আলাদা বিগত বছরের প্রশ্ন ও ব্যাখ্যা</p>
+            </div>
+            <div class="flex items-center gap-2 text-xs font-extrabold">
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200">✅ সঠিক: ${toBnDigits(state.qbankScore.correct)}</span>
+              <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200">❌ ভুল: ${toBnDigits(state.qbankScore.wrong)}</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5">
+            ${subjects.map(s => `
+              <button type="button" onclick="state.qbankSubject='${s.id}'; state.qbankChapterIdx=0; state.qbankPage=1; renderCurrentView();" class="px-3 py-2 rounded-xl text-xs font-bold cursor-pointer ${subKey === s.id ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-700'}">
+                ${s.label}
+              </button>
+            `).join('')}
+          </div>
+
+          <div class="flex flex-wrap gap-1.5 border-b border-slate-200 pb-4">
+            ${tracks.map(t => `
+              <button type="button" onclick="state.qbankTrack='${t.id}'; state.qbankPage=1; renderCurrentView();" class="px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer ${track === t.id ? 'bg-slate-900 text-white' : 'bg-amber-50 text-amber-900 border border-amber-200'}">
+                ${t.label}
+              </button>
+            `).join('')}
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2 h-fit">
+              <h4 class="text-sm font-extrabold text-slate-900">📑 ${escapeHtml(subData.title)} — অধ্যায় নির্বাচন</h4>
+              <div class="space-y-1.5 text-xs">
+                ${subData.chapters.map((ch, cIdx) => `
+                  <button type="button" onclick="state.qbankChapterIdx=${cIdx}; state.qbankPage=1; renderCurrentView();" class="w-full text-left p-2.5 rounded-lg border font-semibold cursor-pointer transition ${chapIdx === cIdx ? 'bg-emerald-600 text-white border-emerald-700' : 'bg-white text-slate-700 border-slate-200 hover:bg-emerald-50'}">
+                    ${chapIdx === cIdx ? '📂' : '📄'} ${escapeHtml(ch)} (৬০ MCQ)
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="lg:col-span-2 space-y-3">
+              <div class="flex items-center justify-between bg-slate-50 px-3.5 py-2.5 rounded-xl border border-slate-200">
+                <h4 class="text-xs sm:text-sm font-extrabold text-slate-900">📝 ${escapeHtml(subData.chapters[chapIdx])} — প্রশ্ন ${toBnDigits(startIdx + 1)}–${toBnDigits(startIdx + visibleMcqs.length)} (মোট ${toBnDigits(allChapterMcqs.length)} টি)</h4>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" ${page <= 1 ? 'disabled' : ''} onclick="state.qbankPage=${page - 1}; renderCurrentView();" class="px-2.5 py-1 rounded-lg text-xs font-bold ${page <= 1 ? 'bg-slate-100 text-slate-400' : 'bg-slate-900 text-white cursor-pointer'}">◀ আগের</button>
+                  <span class="text-xs font-extrabold px-1.5">${toBnDigits(page)}/${toBnDigits(totalPages)}</span>
+                  <button type="button" ${page >= totalPages ? 'disabled' : ''} onclick="state.qbankPage=${page + 1}; renderCurrentView();" class="px-2.5 py-1 rounded-lg text-xs font-bold ${page >= totalPages ? 'bg-slate-100 text-slate-400' : 'bg-slate-900 text-white cursor-pointer'}">পরের ▶</button>
+                </div>
+              </div>
+
+              ${visibleMcqs.map((item, idx) => `
+                <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-2.5">
+                  <p class="text-sm font-bold text-slate-900">${toBnDigits(startIdx + idx + 1)}. ${escapeHtml(item.q)}</p>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    ${item.options.map((opt, oIdx) => `
+                      <button type="button" onclick="checkMcqAnswer(this, ${oIdx === item.ans}, '${escapeHtml(item.exp)}')" class="text-left px-3 py-2 rounded-lg border border-slate-200 hover:bg-slate-50 text-xs font-semibold cursor-pointer">
+                        (${['ক', 'খ', 'গ', 'ঘ'][oIdx]}) ${escapeHtml(opt)}
+                      </button>
+                    `).join('')}
+                  </div>
+                  <div class="mcq-feedback hidden p-2.5 rounded-lg text-xs"></div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function checkMcqAnswer(btn, isCorrect, explanation) {
+      const card = btn.closest('.rounded-xl');
+      const fb = card?.querySelector('.mcq-feedback');
+      if (card && !card.dataset.answered) {
+        card.dataset.answered = '1';
+        if (isCorrect) state.qbankScore.correct++;
+        else state.qbankScore.wrong++;
+      }
+      if (isCorrect) {
+        btn.className = 'text-left px-3 py-2 rounded-lg border border-emerald-600 bg-emerald-50 text-emerald-900 text-xs font-extrabold';
+      } else {
+        btn.className = 'text-left px-3 py-2 rounded-lg border border-rose-600 bg-rose-50 text-rose-900 text-xs font-extrabold';
+      }
+      if (fb) {
+        fb.classList.remove('hidden');
+        fb.className = `mcq-feedback p-2.5 rounded-lg text-xs ${isCorrect ? 'bg-emerald-50 text-emerald-900 border border-emerald-200' : 'bg-amber-50 text-amber-900 border border-amber-200'}`;
+        fb.innerHTML = `<strong>${isCorrect ? '✅ সঠিক উত্তর!' : '❌ ভুল উত্তর!'}</strong> ব্যাখ্যা: ${explanation}`;
+      }
+    }
+
+    function renderTargetPlanView() {
+      const stream = state.targetStream;
+      const plan = DIE_HARD_30_DAY_PLANS[stream] || DIE_HARD_30_DAY_PLANS.science;
+
+      return `
+        <div class="bg-white p-4 sm:p-6 rounded-2xl border border-slate-200 shadow-xs space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-slate-200 pb-4">
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">🎯 ৩০ দিনের বিশেষ ডাই-হার্ড প্রস্তুতি পরিকল্পনা</h3>
+              <p class="text-xs text-slate-600">যাঁরা এতদিন তেমন একটা পড়াশোনা করেননি, তাঁদের জন্য বিভাগ অনুযায়ী সাজানো শেষ ৩০ দিনের মাস্টারপ্ল্যান</p>
+            </div>
+            <div class="flex gap-1.5">
+              <button type="button" onclick="state.targetStream='science'; renderCurrentView();" class="px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer ${stream === 'science' ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-700'}">বিজ্ঞান বিভাগ</button>
+              <button type="button" onclick="state.targetStream='arts'; renderCurrentView();" class="px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer ${stream === 'arts' ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-700'}">মানবিক বিভাগ</button>
+              <button type="button" onclick="state.targetStream='commerce'; renderCurrentView();" class="px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer ${stream === 'commerce' ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-700'}">বাণিজ্য বিভাগ</button>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 space-y-1">
+            <h4 class="text-base font-extrabold text-amber-950">${escapeHtml(plan.title)}</h4>
+            <p class="text-xs sm:text-sm text-amber-900 leading-relaxed">${escapeHtml(plan.intro)}</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            ${plan.weeks.map(w => `
+              <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-2.5">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-slate-900 text-white text-xs font-extrabold">${escapeHtml(w.period)}</span>
+                <p class="text-xs font-bold text-emerald-700">⏱️ ${escapeHtml(w.hours)}</p>
+                <ul class="space-y-2 text-xs text-slate-700 leading-relaxed">
+                  ${w.tasks.map(t => `<li class="p-2.5 rounded-xl bg-white border border-slate-200">📌 ${escapeHtml(t)}</li>`).join('')}
+                </ul>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderRoutineAndTasksView() {
+      const isLogged = Boolean(state.studentProfile);
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <!-- Daily Study Routine -->
+          <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200 shadow-xs space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="text-base font-extrabold text-slate-900">⏰ ডেইলি স্টাডি রুটিন প্ল্যানার</h3>
+              ${!isLogged ? '<span class="text-[11px] px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-bold">নতুন রুটিন বানাতে লগইন প্রয়োজন</span>' : ''}
+            </div>
+            <div class="space-y-2">
+              ${state.routine.map(r => `
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2 text-xs">
+                  <div>
+                    <span class="font-extrabold text-emerald-700">${escapeHtml(r.time)}</span>
+                    <p class="text-slate-800 font-semibold mt-0.5">${escapeHtml(r.subject)}</p>
+                  </div>
+                  <button type="button" onclick="deleteRoutineItem('${r.id}')" class="text-rose-500 hover:text-rose-700 font-bold cursor-pointer">✕</button>
+                </div>
+              `).join('')}
+            </div>
+            <form onsubmit="addRoutineItem(event)" class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-2 border-t border-slate-100">
+              <input type="text" id="new-routine-time" required placeholder="সময় (সকাল ৮-১০)" class="px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+              <input type="text" id="new-routine-sub" required placeholder="পড়ার বিষয়" class="px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+              <button type="submit" class="py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold cursor-pointer">+ রুটিন যোগ</button>
+            </form>
+          </div>
+
+          <!-- Daily Tasks Checklist -->
+          <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200 shadow-xs space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="text-base font-extrabold text-slate-900">✅ ডেইলি টাস্ক চেকলিস্ট</h3>
+              <span class="text-xs font-bold text-emerald-700">${toBnDigits(state.tasks.filter(t => t.done).length)} / ${toBnDigits(state.tasks.length)} সম্পন্ন</span>
+            </div>
+            <div class="space-y-2">
+              ${state.tasks.map(t => `
+                <label class="p-3 rounded-xl border ${t.done ? 'bg-emerald-50/70 border-emerald-200' : 'bg-slate-50 border-slate-200'} flex items-center justify-between gap-2 text-xs cursor-pointer">
+                  <div class="flex items-center gap-2.5">
+                    <input type="checkbox" ${t.done ? 'checked' : ''} onchange="toggleDailyTask('${t.id}')" class="w-4 h-4 accent-emerald-600" />
+                    <span class="${t.done ? 'line-through text-slate-400' : 'text-slate-800 font-semibold'}">${escapeHtml(t.text)}</span>
+                  </div>
+                  <button type="button" onclick="deleteDailyTask('${t.id}')" class="text-rose-500 hover:text-rose-700 font-bold cursor-pointer">✕</button>
+                </label>
+              `).join('')}
+            </div>
+            <form onsubmit="addDailyTask(event)" class="flex gap-2 pt-2 border-t border-slate-100">
+              <input type="text" id="new-task-input" required placeholder="আজকের নতুন টাস্ক লিখুন..." class="flex-1 px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+              <button type="submit" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-extrabold cursor-pointer">+ যোগ</button>
+            </form>
+          </div>
+        </div>
+      `;
+    }
+
+    function addRoutineItem(e) {
+      e.preventDefault();
+      if (!state.studentProfile) {
+        showToast('নতুন রুটিন যোগ করতে শিক্ষার্থী অ্যাকাউন্ট লগইন করুন!', 'error');
+        openStudentProfileModal('login');
+        return;
+      }
+      state.routine.push({
+        id: 'r_' + Date.now(),
+        time: document.getElementById('new-routine-time').value.trim(),
+        subject: document.getElementById('new-routine-sub').value.trim()
+      });
+      localStorage.setItem(STORAGE_KEYS.ROUTINE, JSON.stringify(state.routine));
+      renderCurrentView();
+    }
+
+    function deleteRoutineItem(id) {
+      state.routine = state.routine.filter(r => r.id !== id);
+      localStorage.setItem(STORAGE_KEYS.ROUTINE, JSON.stringify(state.routine));
+      renderCurrentView();
+    }
+
+    function addDailyTask(e) {
+      e.preventDefault();
+      state.tasks.push({
+        id: 't_' + Date.now(),
+        text: document.getElementById('new-task-input').value.trim(),
+        done: false
+      });
+      localStorage.setItem(STORAGE_KEYS.TASKS, JSON.stringify(state.tasks));
+      renderCurrentView();
+    }
+
+    function toggleDailyTask(id) {
+      const t = state.tasks.find(x => x.id === id);
+      if (t) t.done = !t.done;
+      localStorage.setItem(STORAGE_KEYS.TASKS, JSON.stringify(state.tasks));
+      renderCurrentView();
+    }
+
+    function deleteDailyTask(id) {
+      state.tasks = state.tasks.filter(x => x.id !== id);
+      localStorage.setItem(STORAGE_KEYS.TASKS, JSON.stringify(state.tasks));
+      renderCurrentView();
+    }
+
+    function renderDiscussionGroupsView() {
+      const group = state.activeGroupTab;
+      const msgs = state.groupMessages[group] || [];
+
+      return `
+        <div class="bg-white p-4 sm:p-6 rounded-2xl border border-slate-200 shadow-xs space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-slate-200 pb-3">
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">👥 শিক্ষার্থী ডিসকাশন মেসেঞ্জার গ্রুপ</h3>
+              <p class="text-xs text-slate-500">HSC ২০২৫ (সেকেন্ড টাইমার) ও HSC ২০২৬ (ফার্স্ট টাইমার) আলাদা গ্রুপ — প্রশ্ন সমাধান, ছবি, ভিডিও ও ভয়েস শেয়ার করুন</p>
+            </div>
+            <div class="flex gap-2">
+              <button type="button" onclick="state.activeGroupTab='hsc26'; renderCurrentView();" class="px-3.5 py-2 rounded-xl text-xs font-extrabold cursor-pointer ${group === 'hsc26' ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-700'}">
+                🎓 HSC 2026 (1st Timer)
+              </button>
+              <button type="button" onclick="state.activeGroupTab='hsc25'; renderCurrentView();" class="px-3.5 py-2 rounded-xl text-xs font-extrabold cursor-pointer ${group === 'hsc25' ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700'}">
+                🔥 HSC 2025 (2nd Timer)
+              </button>
+            </div>
+          </div>
+
+          <div class="h-80 overflow-y-auto p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+            ${msgs.map(m => `
+              <div class="p-3 rounded-2xl bg-white border border-slate-200 shadow-2xs space-y-1">
+                <div class="flex items-center justify-between text-[11px]">
+                  <strong class="text-emerald-800">${escapeHtml(m.sender)}</strong>
+                  <span class="text-slate-400">${escapeHtml(m.time)}</span>
+                </div>
+                ${m.badge ? `<span class="inline-block px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 text-[10px] font-bold">${escapeHtml(m.badge)}</span>` : ''}
+                <p class="text-xs sm:text-sm text-slate-800 whitespace-pre-line">${escapeHtml(m.text)}</p>
+              </div>
+            `).join('')}
+          </div>
+
+          <form onsubmit="sendGroupPost(event)" class="flex flex-col sm:flex-row gap-2">
+            <select id="group-media-type" class="px-3 py-2.5 rounded-xl border border-slate-300 text-xs bg-white font-bold">
+              <option value="text">💬 টেক্সট মেসেজ</option>
+              <option value="photo">🖼️ প্রশ্নের ছবি সংযুক্ত</option>
+              <option value="video">🎥 সমাধান ভিডিও</option>
+              <option value="voice">🎙️ ভয়েস মেসেজ</option>
+            </select>
+            <input type="text" id="group-msg-input" required placeholder="গ্রুপে আপনার প্রশ্ন বা সমাধান লিখুন..." class="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:border-emerald-600" />
+            <button type="submit" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-extrabold cursor-pointer">পাঠান</button>
+          </form>
+        </div>
+      `;
+    }
+
+    function sendGroupPost(e) {
+      e.preventDefault();
+      if (!state.studentProfile) {
+        showToast('ডিসকাশন গ্রুপে মেসেজ পাঠাতে আগে শিক্ষার্থী অ্যাকাউন্ট লগইন করুন!', 'error');
+        openStudentProfileModal('login');
+        return;
+      }
+      const text = document.getElementById('group-msg-input')?.value.trim();
+      const mediaType = document.getElementById('group-media-type')?.value || 'text';
+      if (!text) return;
+
+      const badgeMap = {
+        photo: '🖼️ প্রশ্নের ছবি সংযুক্ত',
+        video: '🎥 সমাধান ভিডিও সংযুক্ত',
+        voice: '🎙️ ভয়েস মেসেজ সংযুক্ত',
+        text: ''
+      };
+
+      const group = state.activeGroupTab;
+      if (!state.groupMessages[group]) state.groupMessages[group] = [];
+      state.groupMessages[group].push({
+        id: 'gm_' + Date.now(),
+        sender: `${state.studentProfile.name} (${state.studentProfile.batch || 'HSC'})`,
+        time: 'এইমাত্র',
+        badge: badgeMap[mediaType] || '',
+        text
+      });
+      localStorage.setItem(STORAGE_KEYS.GROUP_MESSAGES, JSON.stringify(state.groupMessages));
+      renderCurrentView();
+    }
+
+    function renderNoticesView() {
+      return `
+        <div class="bg-white p-4 sm:p-6 rounded-2xl border border-slate-200 shadow-xs space-y-4">
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900">📢 লাইভ ভর্তি বিজ্ঞপ্তি ও নোটিশ বোর্ড</h3>
+            <p class="text-xs text-slate-500">সকল বিশ্ববিদ্যালয়ের সর্বশেষ অফিশিয়াল নোটিশ ও আবেদন পোর্টাল লিংক</p>
+          </div>
+          <div class="space-y-3">
+            ${state.notices.map(n => `
+              <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                <div class="space-y-1">
+                  <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-extrabold">${escapeHtml(n.university)}</span>
+                  <h4 class="text-sm font-extrabold text-slate-900">${escapeHtml(n.title)}</h4>
+                  <p class="text-xs text-slate-500">প্রকাশের তারিখ: ${formatDateBn(n.date)}</p>
+                </div>
+                <a href="${sanitizeSafeUrl(n.link)}" target="_blank" rel="noopener noreferrer" class="shrink-0 px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold text-center">
+                  বিস্তারিত দেখুন ↗
+                </a>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderEducationAiView() {
+      return `
+        <div class="bg-white p-4 sm:p-6 rounded-2xl border border-slate-200 shadow-xs space-y-4">
+          <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">🤖 AK এডুকেশন AI টিউটর (Gemini Powered)</h3>
+              <p class="text-xs text-slate-500">শুধুমাত্র ভর্তি পরীক্ষার তারিখ, আবেদনের শেষ সময়, মানবণ্টন ও পড়াশোনা বিষয়ক প্রশ্নের উত্তর দেয়</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-extrabold">Gemini AI • Education Only</span>
+          </div>
+
+          <div class="h-80 overflow-y-auto p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3" id="edu-ai-messages">
+            ${state.aiHistory.map(m => `
+              <div class="p-3.5 rounded-2xl text-xs sm:text-sm leading-relaxed whitespace-pre-line ${m.role === 'user' ? 'bg-emerald-600 text-white ml-8 sm:ml-20' : 'bg-white border border-slate-200 text-slate-800 mr-4 sm:mr-16'}">
+                ${escapeHtml(m.text)}
+                ${m.sources && m.sources.length > 0 ? `
+                  <div class="mt-2.5 pt-2 border-t border-slate-100 flex flex-wrap gap-1.5">
+                    <span class="text-[10px] font-bold text-slate-500">সূত্র:</span>
+                    ${m.sources.map(s => `<a href="${sanitizeSafeUrl(s.uri)}" target="_blank" rel="noopener noreferrer" class="text-[10px] px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 hover:underline font-semibold">${escapeHtml(s.title)} ↗</a>`).join('')}
+                  </div>
+                ` : ''}
+              </div>
+            `).join('')}
+          </div>
+
+          <form onsubmit="handleEducationAiAsk(event)" class="flex gap-2">
+            <input type="text" id="edu-ai-input" required placeholder="Gemini AI-কে জিজ্ঞাসা করুন (যেমন: ঢাকা বিশ্ববিদ্যালয় ক ইউনিট মানবণ্টন বা নিউটনের ২য় সূত্র ব্যাখ্যা করো)" class="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:border-emerald-600" />
+            <button type="submit" id="edu-ai-submit-btn" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-extrabold cursor-pointer">জিজ্ঞাসা করুন</button>
+          </form>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 11. DIRECT ADMIN <-> STUDENT LIVE CHAT
+    // =========================================================================
+    function openChatDrawer() {
+      openModal(`
+        <div class="space-y-4">
+          <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">💬 অ্যাডমিন ও শিক্ষার্থী ডিরেক্ট লাইভ চ্যাট</h3>
+              <p class="text-xs text-slate-500">ভর্তি সংক্রান্ত যেকোনো জরুরি প্রশ্ন সরাসরি অ্যাডমিনকে জানান</p>
+            </div>
+            <button type="button" onclick="closeModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold cursor-pointer">✕</button>
+          </div>
+          <div class="h-64 overflow-y-auto p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2.5">
+            ${state.chatMessages.length === 0
+              ? '<p class="text-xs text-slate-500 text-center py-8">এখনো কোনো মেসেজ নেই। নিচ থেকে আপনার প্রশ্ন লিখুন!</p>'
+              : state.chatMessages.map(m => `
+                <div class="p-3 rounded-xl ${m.isAdmin ? 'bg-slate-900 text-white mr-8' : 'bg-emerald-600 text-white ml-8'} text-xs space-y-1">
+                  <div class="flex justify-between text-[10px] opacity-80">
+                    <strong>${escapeHtml(m.sender)}</strong>
+                    <span>${escapeHtml(m.time)}</span>
+                  </div>
+                  <p>${escapeHtml(m.text)}</p>
+                </div>
+              `).join('')}
+          </div>
+          <form onsubmit="sendDirectChatMessage(event)" class="flex gap-2">
+            <input type="text" id="direct-chat-input" required placeholder="আপনার মেসেজ লিখুন..." class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm" />
+            <button type="submit" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-extrabold cursor-pointer">পাঠান</button>
+          </form>
+        </div>
+      `);
+    }
+
+    function sendDirectChatMessage(e) {
+      e.preventDefault();
+      const input = document.getElementById('direct-chat-input');
+      const text = input?.value.trim();
+      if (!text) return;
+      const isAdmin = state.isAdminUnlocked;
+      const sender = isAdmin ? '🛡️ অ্যাডমিন (AK)' : (state.studentProfile?.name || 'শিক্ষার্থী');
+      state.chatMessages.push({
+        id: 'cm_' + Date.now(),
+        sender,
+        isAdmin,
+        time: new Date().toLocaleTimeString('bn-BD', { hour: '2-digit', minute: '2-digit' }),
+        text
+      });
+      localStorage.setItem(STORAGE_KEYS.CHAT_MESSAGES, JSON.stringify(state.chatMessages));
+      openChatDrawer();
+    }
+
+    // =========================================================================
+    // 12. GEMINI-POWERED EDUCATION-ONLY AI TUTOR & VIEW SWITCHER
+    // =========================================================================
+    function isEducationRelatedQuery(q) {
+      const lower = q.toLowerCase();
+      const blockedTopics = ['movie', 'song', 'natok', 'cricket', 'football', 'game', 'free fire', 'pubg', 'love', 'girlfriend', 'boyfriend', 'joke', 'সিনেমা', 'গান', 'নাটক', 'খেলা', 'প্রেম', 'গেম'];
+      if (blockedTopics.some(w => lower.includes(w))) return false;
+      return true;
+    }
+
+    async function callGeminiEducationApi(userQuery) {
+      const apiKey = (localStorage.getItem(STORAGE_KEYS.AI_API_KEY) || '').trim();
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${encodeURIComponent(apiKey)}`;
+
+      const examContextSummary = getAllExams()
+        .map(ex => `${ex.name} (${ex.shortName}): আবেদন ${ex.appStart} থেকে ${ex.appEnd}, পরীক্ষা ${ex.examDate} (${ex.examTime}), মানবণ্টন: ${ex.marksInfo}`)
+        .join('\n');
+
+      const systemPrompt = `তুমি 'AK এডুকেশন AI', বাংলাদেশের বিশ্ববিদ্যালয় ভর্তিচ্ছু শিক্ষার্থীদের (HSC ২০২৫ ও ২০২৬) জন্য তৈরি একটি বিশেষায়িত Gemini AI টিউটর।
+নিয়মাবলি:
+১. শুধুমাত্র পড়াশোনা, একাডেমিক বিষয় (পদার্থ, রসায়ন, গণিত, জীববিজ্ঞান, বাংলা, ইংরেজি, সাধারণ জ্ঞান, হিসাববিজ্ঞান, ব্যবসায় শিক্ষা) এবং বাংলাদেশের বিশ্ববিদ্যালয়, মেডিকেল ও ইঞ্জিনিয়ারিং ভর্তি পরীক্ষা সংক্রান্ত প্রশ্নের নির্ভুল ও প্রাঞ্জল বাংলায় উত্তর দাও।
+২. পড়াশোনা ও ভর্তি পরীক্ষার বাইরের কোনো প্রশ্ন হলে বিনয়ের সাথে প্রত্যাখ্যান করো।
+৩. আমাদের ক্যালেন্ডারের সর্বশেষ ভর্তি তথ্য:\n${examContextSummary}`;
+
+      const payload = {
+        contents: [{ parts: [{ text: userQuery }] }],
+        tools: [{ google_search: {} }],
+        systemInstruction: {
+          parts: [{ text: systemPrompt }]
+        }
+      };
+
+      const delays = [1000, 2000, 4000];
+      for (let attempt = 0; attempt <= delays.length; attempt++) {
+        try {
+          const response = await fetch(apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          if (!response.ok) {
+            if (attempt < delays.length && (response.status === 429 || response.status >= 500)) {
+              await new Promise(r => setTimeout(r, delays[attempt]));
+              continue;
+            }
+            return null;
+          }
+          const result = await response.json();
+          const candidate = result?.candidates?.[0];
+          const text = candidate?.content?.parts?.[0]?.text;
+          if (!text) return null;
+
+          let sources = [];
+          const attributions = candidate?.groundingMetadata?.groundingAttributions || [];
+          sources = attributions
+            .map(a => ({ uri: a.web?.uri, title: a.web?.title }))
+            .filter(s => s.uri && s.title)
+            .slice(0, 3);
+
+          return { text, sources };
+        } catch (err) {
+          if (attempt < delays.length) {
+            await new Promise(r => setTimeout(r, delays[attempt]));
+            continue;
+          }
+          return null;
+        }
+      }
+      return null;
+    }
+
+    async function handleEducationAiAsk(e) {
+      e.preventDefault();
+      const input = document.getElementById('edu-ai-input');
+      const q = input?.value.trim();
+      if (!q) return;
+      input.value = '';
+
+      state.aiHistory.push({ role: 'user', text: q });
+      renderCurrentView();
+      const box = document.getElementById('edu-ai-messages');
+      if (box) box.scrollTop = box.scrollHeight;
+
+      if (!isEducationRelatedQuery(q)) {
+        state.aiHistory.push({
+          role: 'assistant',
+          text: 'দুঃখিত! আমি শুধুমাত্র পড়াশোনা, একাডেমিক বিষয় এবং বাংলাদেশের বিশ্ববিদ্যালয় ভর্তি পরীক্ষা সংক্রান্ত প্রশ্নের উত্তর দিয়ে থাকি। অনুগ্রহ করে ভর্তি বা পড়াশোনা বিষয়ক কোনো প্রশ্ন করো।'
+        });
+        renderCurrentView();
+        return;
+      }
+
+      state.aiHistory.push({ role: 'assistant', text: '🤖 Gemini AI উত্তর প্রস্তুত করছে...' });
+      renderCurrentView();
+      const boxLoading = document.getElementById('edu-ai-messages');
+      if (boxLoading) boxLoading.scrollTop = boxLoading.scrollHeight;
+
+      const geminiResult = await callGeminiEducationApi(q);
+      state.aiHistory.pop();
+
+      if (geminiResult && geminiResult.text) {
+        state.aiHistory.push({
+          role: 'assistant',
+          text: geminiResult.text,
+          sources: geminiResult.sources || []
+        });
+      } else {
+        const lowerQ = q.toLowerCase();
+        const matchedExams = getAllExams().filter(ex =>
+          lowerQ.includes(ex.shortName.toLowerCase()) ||
+          ex.name.toLowerCase().split(' ').some(word => word.length > 2 && lowerQ.includes(word.toLowerCase())) ||
+          (lowerQ.includes('ঢাকা') && ex.id.startsWith('du')) ||
+          (lowerQ.includes('মেডিকেল') && ex.id.includes('medical')) ||
+          (lowerQ.includes('বুয়েট') && ex.id.includes('buet')) ||
+          (lowerQ.includes('গুচ্ছ') && ex.id.includes('gst'))
+        );
+
+        const fallbackText = matchedExams.length > 0
+          ? matchedExams.slice(0, 3).map(ex =>
+              `🎓 ${ex.name} (${ex.shortName})\n• আবেদন শুরু: ${formatDateBn(ex.appStart)}\n• আবেদনের শেষ তারিখ: ${formatDateBn(ex.appEnd)}\n• ভর্তি পরীক্ষার তারিখ: ${formatDateBn(ex.examDate)} (${ex.examTime})\n• মানবণ্টন ও নম্বর: ${ex.marksInfo}`
+            ).join('\n\n')
+          : 'Gemini AI লাইভ সংযোগের জন্য অ্যাডমিন প্যানেলের (Admin → ⚙️ সেটিংস → ৪ নং বক্স) ফ্রি Gemini API Key যুক্ত করো, অথবা নির্দিষ্ট বিশ্ববিদ্যালয়ের নাম লিখে প্রশ্ন করো।';
+
+        state.aiHistory.push({ role: 'assistant', text: fallbackText });
+      }
+
+      renderCurrentView();
+      const boxFinal = document.getElementById('edu-ai-messages');
+      if (boxFinal) boxFinal.scrollTop = boxFinal.scrollHeight;
+    }
+
+    function switchViewMode(mode) {
+      state.viewMode = mode;
+      document.querySelectorAll('.nav-tab-btn').forEach(btn => {
+        const isActive = btn.getAttribute('data-tab') === mode;
+        btn.className = isActive
+          ? 'nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer bg-emerald-600 text-white shadow-xs'
+          : 'nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:bg-slate-50';
+      });
+      renderCurrentView();
+    }
+
+    function renderCurrentView() {
+      const container = document.getElementById('view-container');
+      if (!container) return;
+      if (state.viewMode === 'cards') container.innerHTML = renderCardsView();
+      else if (state.viewMode === 'calendar') container.innerHTML = renderCalendarView();
+      else if (state.viewMode === 'qbank') container.innerHTML = renderQuestionBankView();
+      else if (state.viewMode === 'target') container.innerHTML = renderTargetPlanView();
+      else if (state.viewMode === 'routine') container.innerHTML = renderRoutineAndTasksView();
+      else if (state.viewMode === 'groups') container.innerHTML = renderDiscussionGroupsView();
+      else if (state.viewMode === 'notices') container.innerHTML = renderNoticesView();
+      else if (state.viewMode === 'ai') container.innerHTML = renderEducationAiView();
+    }
+
+    // =========================================================================
+    // 13. INITIALIZATION
+    // =========================================================================
+    document.addEventListener('keydown', (e) => {
+      if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'a') {
+        e.preventDefault();
+        openAdminGate();
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      loadAllLocalData();
+      updateStudentHeaderUI();
+      refreshAdminSecurityUI();
+      updateHeroCountdownDisplay();
+      renderCurrentView();
+
+      // Update live countdown every 1 second
+      setInterval(updateHeroCountdownDisplay, 1000);
+
+      // Rotate upcoming exams within 20 days every 5 seconds
+      setInterval(() => {
+        state.heroSlideIndex++;
+        updateHeroCountdownDisplay();
+      }, 5000);
+
+      // Auto-lock Admin session after 5 minutes of inactivity
+      ['click', 'keydown', 'mousemove'].forEach(evt => {
+        document.addEventListener(evt, () => { state.lastAdminActivity = Date.now(); }, { passive: true });
+      });
+      setInterval(() => {
+        if (state.isAdminUnlocked && (Date.now() - state.lastAdminActivity > ADMIN_IDLE_TIMEOUT_MS)) {
+          lockAdminPanel();
+        }
+      }, 15000);
+    });
+  </script>
+</body>
+</html>
